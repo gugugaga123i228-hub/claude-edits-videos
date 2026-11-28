@@ -228,3 +228,86 @@ def sprite_h(mouth, blink, expr, look, item, h):
         if len(_hcache) > 300: _hcache.clear()
         im = draw_h(mouth, blink, expr, look, item); w = int(SW*h/SH); _hcache[k] = im.resize((w, h), Image.LANCZOS)
     return _hcache[k]
+
+# ---------- creepy Хуйня v2: tall black spindly thing, four arms, glowing red eyes, jagged grin ----------
+def draw_creep(mouth=0, blink=0, expr='normal', tilt=0, item=None):
+    im = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(im); cx = SW//2
+    ink = (18, 14, 22); edge = (60, 50, 70)
+    # legs (bent, spindly)
+    for k in (-1, 1):
+        d.line([(cx+k*40, 1150), (cx+k*190, 1500), (cx+k*110, 1960)], fill=ink, width=34, joint='curve')
+        d.line([(cx+k*110, 1960), (cx+k*200, 1975)], fill=ink, width=26)
+    # torso (thin, hunched)
+    d.polygon([(cx-90, 640), (cx+90, 640), (cx+70, 1180), (cx-70, 1180)], fill=ink, outline=edge)
+    for r in range(5): d.line((cx-60, 720+r*80, cx+60, 735+r*80), fill=edge, width=6)   # ribs
+    # four long arms with claws
+    for k in (-1, 1):
+        for j, (ex, ey, hx, hy) in enumerate([(300, 820, 420, 1180), (250, 980, 330, 1400)]):
+            d.line([(cx+k*80, 700+j*120), (cx+k*ex, ey), (cx+k*hx, hy)], fill=ink, width=26 - j*4, joint='curve')
+            for c in range(4):
+                d.line((cx+k*hx, hy, cx+k*(hx+30+c*14), hy+70+c*8), fill=ink, width=8)
+    if item == 'medal':
+        d.line((cx-70, 700, cx, 860), fill=(220, 40, 40), width=20); d.line((cx+70, 700, cx, 860), fill=(40, 80, 220), width=20)
+        d.ellipse((cx-60, 830, cx+60, 950), fill=(250, 200, 50), outline=OL, width=8)
+    # head (tilted oval) on a long neck
+    hc = Image.new('RGBA', (700, 760), (0, 0, 0, 0)); h = ImageDraw.Draw(hc); hx, hy = 350, 380
+    for s in range(9):   # spiky hair
+        a = math.pi*(1.05 + 0.9*s/8); h.polygon([(hx+200*math.cos(a)-25, hy+250*math.sin(a)), (hx+330*math.cos(a), hy+360*math.sin(a)), (hx+200*math.cos(a)+25, hy+250*math.sin(a))], fill=ink)
+    h.ellipse((hx-230, hy-290, hx+230, hy+290), fill=ink, outline=edge, width=8)
+    for ex in (hx-95, hx+95):
+        if blink: h.line((ex-55, hy-60, ex+55, hy-60), fill=(230, 40, 40), width=12)
+        else:
+            h.ellipse((ex-70, hy-120, ex+70, hy+10), fill=(120, 10, 10))
+            h.ellipse((ex-50, hy-100, ex+50, hy-10), fill=(255, 50, 40))
+            h.ellipse((ex-16, hy-72, ex+16, hy-38), fill=(255, 230, 200))
+    if expr == 'smug':
+        for ex in (hx-95, hx+95): h.polygon([(ex-80, hy-140), (ex+80, hy-90), (ex+80, hy-140)], fill=ink)
+    my = hy + 120; ww = 170; hh = [18, 60, 110, 170][mouth]
+    h.ellipse((hx-ww, my-hh/2, hx+ww, my+hh/2+10), fill=(90, 0, 10))
+    for k in range(9):   # jagged teeth top & bottom
+        x = hx - ww + 20 + k*(2*ww-40)/8
+        h.polygon([(x-16, my-hh/2+2), (x+16, my-hh/2+2), (x, my-hh/2+46)], fill=(245, 240, 225))
+        if mouth: h.polygon([(x-16, my+hh/2+8), (x+16, my+hh/2+8), (x, my+hh/2-34)], fill=(245, 240, 225))
+    if item == 'iphone':
+        iphone_duo(h, hx, my, 0.8)
+    hc = hc.rotate(tilt, resample=Image.BICUBIC)
+    d.line((cx, 680, cx, 560), fill=ink, width=40)
+    im.paste(hc, (cx-350, -40), hc)
+    return im
+
+def draw_teacher(mouth=0, blink=0, expr='normal'):
+    im = Image.new('RGBA', (SW, SH), (0, 0, 0, 0)); d = ImageDraw.Draw(im); cx = SW//2
+    skin = (245, 205, 170)
+    for k in (-1, 1): R(d, (cx+k*90-62, 1280, cx+k*90+62, 1880), (80, 60, 45), r=30)
+    for k in (-1, 1): R(d, (cx+k*90-55, 1840, cx+k*90+55, 1960), (40, 30, 30), r=30)
+    R(d, (cx-220, 760, cx+220, 1330), (110, 80, 55), r=100)
+    d.polygon([(cx-60, 770), (cx, 900), (cx+60, 770)], fill=(240, 240, 240), outline=OL); d.polygon([(cx-18, 800), (cx+18, 800), (cx+10, 1000), (cx-10, 1000)], fill=(180, 30, 40))
+    for k in (-1, 1):
+        R(d, (cx+k*215-55, 800, cx+k*215+55, 1250), (110, 80, 55), r=50); E(d, (cx+k*215-55, 1200, cx+k*215+55, 1310), skin)
+    d.line((cx+215, 1250, cx+420, 820), fill=(140, 90, 40), width=18)    # pointer
+    R(d, (cx-50, 690, cx+50, 800), skin, r=20)
+    hy = 430
+    E(d, (cx-240, hy-270, cx+240, hy+280), skin)
+    for k in (-1, 1): E(d, (cx+k*215-60, hy-60, cx+k*215+60, hy+110), (200, 200, 205))
+    d.arc((cx-80, hy-230, cx+20, hy-150), 200, 340, fill=(210, 170, 140), width=8)
+    for ex in (cx-95, cx+95):
+        d.ellipse((ex-75, hy-40, ex+75, hy+90), outline=OL, width=12)
+        if blink: d.line((ex-40, hy+25, ex+40, hy+25), fill=OL, width=10)
+        else: d.ellipse((ex-22, hy+2, ex+22, hy+46), fill=OL)
+    d.line((cx-20, hy+25, cx+20, hy+25), fill=OL, width=10)
+    d.chord((cx-110, hy+95, cx+110, hy+190), 180, 360, fill=(150, 150, 155), outline=OL, width=8)
+    if expr == 'angry': d.line((cx-160, hy-80, cx-40, hy-50), fill=OL, width=16); d.line((cx+160, hy-80, cx+40, hy-50), fill=OL, width=16)
+    my = hy + 195
+    if mouth == 0: d.line((cx-50, my, cx+50, my), fill=OL, width=12)
+    else:
+        hh = [0, 30, 55, 80][mouth]; d.ellipse((cx-60, my-hh/2, cx+60, my+hh/2+8), fill=(140, 30, 50), outline=OL, width=LW)
+    return im
+
+_c2 = {}
+def sprite2(kind, mouth, blink, expr, extra, h):
+    k = (kind, mouth, blink, expr, extra, h)
+    if k not in _c2:
+        if len(_c2) > 300: _c2.clear()
+        im = draw_creep(mouth, blink, expr, extra[0], extra[1]) if kind == 'C' else draw_teacher(mouth, blink, expr)
+        w = int(SW*h/SH); _c2[k] = im.resize((w, h), Image.LANCZOS)
+    return _c2[k]
