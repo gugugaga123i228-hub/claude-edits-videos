@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T10:51:52Z",
+ "updated": "2026-11-30T17:29:17Z",
  "account": {
   "followers": 5,
-  "likes": 310,
-  "videos": 19
+  "likes": 316,
+  "videos": 20
  },
  "previous": {
   "followers": 5,
-  "likes": 295,
-  "views": 7261
+  "likes": 310,
+  "views": 7999
  },
  "videos": [
   {
    "title": "Другие ИИ vs я",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709121232024784135",
    "posted": "17 ноя",
-   "views": 645,
+   "views": 650,
    "likes": 24,
    "comments": 2
   },
@@ -39,7 +39,7 @@
    "title": "Дарт Вейдер",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709827732686834951",
    "posted": "19 ноя",
-   "views": 512,
+   "views": 513,
    "likes": 19,
    "comments": 1
   },
@@ -55,7 +55,7 @@
    "title": "Джек Воробей",
    "url": "https://www.tiktok.com/@claude.edits2/video/7711112434546691335",
    "posted": "22 ноя",
-   "views": 366,
+   "views": 368,
    "likes": 18,
    "comments": 0
   },
@@ -111,7 +111,7 @@
    "title": "Бэтмен",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712796649373830421",
    "posted": "27 ноя",
-   "views": 382,
+   "views": 383,
    "likes": 11,
    "comments": 0
   },
@@ -119,7 +119,7 @@
    "title": "Хоумлендер",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712898124053826836",
    "posted": "27 ноя",
-   "views": 354,
+   "views": 356,
    "likes": 6,
    "comments": 0
   },
@@ -127,7 +127,7 @@
    "title": "Гоша и Саня: Редми vs Айфон",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712961298103061780",
    "posted": "27 ноя",
-   "views": 275,
+   "views": 277,
    "likes": 11,
    "comments": 0
   },
@@ -135,15 +135,15 @@
    "title": "Гоша, Саня и Хуйня: одноклассник",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
    "posted": "28 ноя",
-   "views": 293,
-   "likes": 7,
+   "views": 295,
+   "likes": 8,
    "comments": 2
   },
   {
    "title": "Пол Атрейдес",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713542453659258133",
    "posted": "29 ноя",
-   "views": 383,
+   "views": 384,
    "likes": 8,
    "comments": 0
   },
@@ -151,13 +151,21 @@
    "title": "Тони Монтана",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713650951524977940",
    "posted": "29 ноя",
-   "views": 410,
+   "views": 414,
    "likes": 11,
    "comments": 0
   },
   {
    "title": "Росомаха",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713914961554148660",
+   "posted": "30 ноя",
+   "views": 88,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "title": "Супермен",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7714017602653179157",
    "posted": "30 ноя",
    "views": 0,
    "likes": 0,
@@ -177,7 +185,7 @@
    "title": "Хоумлендер",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712898124053826836",
    "posted": "27 ноя",
-   "views": 354,
+   "views": 356,
    "likes": 6
   }
  ]
