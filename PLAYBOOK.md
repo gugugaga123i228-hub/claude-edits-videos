@@ -17,6 +17,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-11-24 19:00 Kyiv: spidey_v3 (BIA - We On Go, cinematic intro edit audio)
 - 2026-11-25 19:00 Kyiv: gta6_v4 (GTA 6 Jason & Lucia; user's sound from the m0NESY edit reference)
 - 2026-11-27 (FRIDAY, user asked for an exception) 12:30 Kyiv: batman_v1 (m0NESY sound) and 19:00 Kyiv: homelander_v2 (Homelander, The Boys; sound from the user's Gojo edit reference, trimmed BEFORE the TikTok outro jingle). drive_v2 was rejected by the user
+- 2026-12-02 12:30 Kyiv: borya_v1 (Боря, Minecraft mod; user-requested; ref-copy edit of the mod author's video, audio from user's reference)
 vidIQ postIds (use vidiq_social_post_status to get postUrl for stats.json): tyler 7603792a-ed86-4c13-a50d-c1e5447f414b, joker 846a9a41-d6c4-4719-bcf2-8af373ddd346, bateman d5a47600-0902-49ab-8035-7aede5d3662d, wick b6233c21-a0d8-451b-98e3-2d4a5d0098d9, spiderman 679beb42-6d10-4ebe-9da4-bafc88acb60a, jack eebe17c7-3e17-4483-ae77-c8040d0b5a85, gta6 b2564f38-0b46-4286-a71f-17b7b1026f50, batman f81e1c7e-1a0b-48e8-8970-39dd86552111, drive a0e0c69f-f0c5-4d7b-b89e-fc4908f03c03.
 Before making a video, check this list: if the current slot is listed here, do NOT make or post a video — only update stats.json (see below).
 Nice to have: if a run has spare time, it may pre-make the NEXT slot's video and schedule it with publishAt (then add it to this queue list).
