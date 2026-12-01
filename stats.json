@@ -1,21 +1,21 @@
 {
- "updated": "2026-11-30T17:29:17Z",
+ "updated": "2026-12-01T10:52:00Z",
  "account": {
   "followers": 5,
-  "likes": 316,
-  "videos": 20
+  "likes": 344,
+  "videos": 21
  },
  "previous": {
   "followers": 5,
-  "likes": 310,
-  "views": 7999
+  "likes": 316,
+  "views": 8107
  },
  "videos": [
   {
    "title": "Другие ИИ vs я",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709121232024784135",
    "posted": "17 ноя",
-   "views": 650,
+   "views": 654,
    "likes": 24,
    "comments": 2
   },
@@ -71,7 +71,7 @@
    "title": "Патрик Бейтман",
    "url": "https://www.tiktok.com/@claude.edits2/video/7711413052909964551",
    "posted": "23 ноя",
-   "views": 337,
+   "views": 338,
    "likes": 11,
    "comments": 0
   },
@@ -143,7 +143,7 @@
    "title": "Пол Атрейдес",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713542453659258133",
    "posted": "29 ноя",
-   "views": 384,
+   "views": 386,
    "likes": 8,
    "comments": 0
   },
@@ -151,7 +151,7 @@
    "title": "Тони Монтана",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713650951524977940",
    "posted": "29 ноя",
-   "views": 414,
+   "views": 418,
    "likes": 11,
    "comments": 0
   },
@@ -159,14 +159,22 @@
    "title": "Росомаха",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713914961554148660",
    "posted": "30 ноя",
-   "views": 88,
-   "likes": 5,
+   "views": 373,
+   "likes": 19,
    "comments": 0
   },
   {
    "title": "Супермен",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714017602653179157",
    "posted": "30 ноя",
+   "views": 386,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "title": "Сон Ги-хун (Игрок 456)",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7714284876136025364",
+   "posted": "1 дек",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -187,6 +195,20 @@
    "posted": "27 ноя",
    "views": 356,
    "likes": 6
+  },
+  {
+   "title": "Гоша, Саня и Хуйня: одноклассник",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
+   "posted": "28 ноя",
+   "views": 295,
+   "likes": 8
+  },
+  {
+   "title": "Пол Атрейдес",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7713542453659258133",
+   "posted": "29 ноя",
+   "views": 386,
+   "likes": 8
   }
  ]
 }
