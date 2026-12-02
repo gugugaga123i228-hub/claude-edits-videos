@@ -18,6 +18,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-11-25 19:00 Kyiv: gta6_v4 (GTA 6 Jason & Lucia; user's sound from the m0NESY edit reference)
 - 2026-11-27 (FRIDAY, user asked for an exception) 12:30 Kyiv: batman_v1 (m0NESY sound) and 19:00 Kyiv: homelander_v2 (Homelander, The Boys; sound from the user's Gojo edit reference, trimmed BEFORE the TikTok outro jingle). drive_v2 was rejected by the user
 - 2026-12-03 19:00 Kyiv: joker19_v1 (Joker 2019, Joaquin Phoenix; STYLE v5; sound refs/r093.wav; postId 93d2bf9f-2981-49e1-a1a1-a9bf9602f485)
+- 2026-12-02 12:30 Kyiv: borya_v2 too (user wanted both versions at once; calmer r088 sound, edit34 crossfades, square; postId 8db62a92-fb19-431a-af25-e2b2cb397d8f)
 - 2026-12-02 12:30 Kyiv: borya_v1 (Боря, Minecraft mod; user-requested; ref-copy edit of the mod author's video, audio from user's reference)
 vidIQ postIds (use vidiq_social_post_status to get postUrl for stats.json): tyler 7603792a-ed86-4c13-a50d-c1e5447f414b, joker 846a9a41-d6c4-4719-bcf2-8af373ddd346, bateman d5a47600-0902-49ab-8035-7aede5d3662d, wick b6233c21-a0d8-451b-98e3-2d4a5d0098d9, spiderman 679beb42-6d10-4ebe-9da4-bafc88acb60a, jack eebe17c7-3e17-4483-ae77-c8040d0b5a85, gta6 b2564f38-0b46-4286-a71f-17b7b1026f50, batman f81e1c7e-1a0b-48e8-8970-39dd86552111, drive a0e0c69f-f0c5-4d7b-b89e-fc4908f03c03, borya c32d7bd6-f367-4e76-a23e-026e71d407b3.
 Before making a video, check this list: if the current slot is listed here, do NOT make or post a video — only update stats.json (see below).
@@ -53,7 +54,7 @@ User: edits must NOT be "шакальные" (blurry/low quality); clean, beauti
 - QUALITY: the old blur came from cropping 720p/1080p 16:9 to 9:16 (~600 px upscaled). Now: output SQUARE 1080x1080 (refs are 1:1) with scripts/edit33.py, cfg "size":[1080,1080]. Sources must be 1080p+ (check ffprobe after vidiq import; vidIQ gives max 1080p — reject 720p packs). 9:16 only if a true 4K source exists.
 - LOOK: clean film frames. NO RGB split, NO punch/zoom-blur, NO bloom/glow spam, NO grain, NO flashes/shake. Real-time speed (v=1; intro v~0.85). Mild grade: tone 0.12, tint 0.4, sat 1.05, bloom 0.06, sharp 0.3, drift 0.03, z0 1.025, tr 0, punch 0, rgb 0, crf 15. Example: configs/joker19_v1.json.
 - CUTS: copy cut times from a reference in refs/refs.json (cuts, bpm, beats per ref): calm 1-2 s intro shots, then a cut on every beat (~0.45 s), 1-2 holds near the end, end card.
-- Used ref sounds: r093 (joker19_v1).
+- Used ref sounds: r093 (joker19_v1), r088 (borya_v2).
 - SOUNDS: refs/rXXX.wav are the user's reference sounds, already trimmed BEFORE the TikTok outro jingle (dur in refs.json). Prefer these (use each once; log which one in Published). Any other TikTok-downloaded audio: cut before the outro.
 - Shots: pick from scripts/shotsheet.py <pack.mp4> <tag> sheets (1:1 center thumbs; skip DARK/other people); character in every shot; set cx per shot if face is off-center; check edit33 preview sheet before rendering.
 - References used by user: Fight Club/Tyler (r081,r082,r084,r085,r087,r088,r091,r093), Joker (r090), STALKER (r089), Jack Sparrow (r095), Minecraft (r096), Brad Pitt (r092), r094.
