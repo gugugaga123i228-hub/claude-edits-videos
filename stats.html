@@ -53,8 +53,8 @@ a{color:inherit;text-decoration:none}
     <div class="card"><div class="lbl">Просмотры</div><div class="val" id="vw">—</div><div class="delta" id="vwd"></div></div>
     <div class="card"><div class="lbl">Видео</div><div class="val" id="cnt">—</div><div class="delta" id="cntd"></div></div>
 
-    <div class="card big"><div class="lbl badge-top">🏆 Самое популярное</div><div id="top"></div></div>
-    <div class="card big"><div class="lbl badge-low">🧊 Самое непопулярное</div><div id="low"></div></div>
+    <div class="card big"><div class="lbl badge-top">🏆 Самое популярное <span style="opacity:.6">(по лайкам)</span></div><div id="top"></div></div>
+    <div class="card big"><div class="lbl badge-low">🧊 Самое непопулярное <span style="opacity:.6">(по лайкам)</span></div><div id="low"></div></div>
 
     <div class="card big next"><div><div class="lbl">Следующее видео</div><div class="val s" id="nxt">—</div></div><span class="pill" id="nxtn"></span></div>
 
@@ -81,7 +81,7 @@ async function load(){
   const tv=vs.reduce((x,v)=>x+(v.views||0),0);$('vw').textContent=vs.some(v=>v.views!=null)?f(tv):'—';
   $('cnt').textContent=f(a.videos??vs.length);
   d($('fold'),a.followers,p.followers);d($('likd'),a.likes,p.likes);d($('vwd'),vs.some(v=>v.views!=null)?tv:null,p.views);
-  const wv=vs.filter(v=>v.views!=null).sort((x,y)=>y.views-x.views);
+  const wv=vs.filter(v=>v.views!=null&&v.likes!=null).sort((x,y)=>(y.likes-x.likes)||(y.views-x.views));
   $('top').innerHTML=vid(wv[0]);$('low').innerHTML=vid(wv.length>1?wv[wv.length-1]:null);
   $('lst').innerHTML=vs.slice().reverse().slice(0,8).map(v=>`<a class="row" href="${v.url||'#'}"><span>${v.title}</span><span class="pill">${v.posted||''}</span></a>`).join('')||'<div class="vm">Пусто</div>';
   const u=s.updated?new Date(s.updated):null;
