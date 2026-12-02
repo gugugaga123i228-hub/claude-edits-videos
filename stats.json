@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02T10:33:52Z",
+ "updated": "2026-12-02T17:14:36Z",
  "account": {
-  "followers": 6,
-  "likes": 341,
-  "videos": 20
+  "followers": 10,
+  "likes": 446,
+  "videos": 21
  },
  "previous": {
-  "followers": 5,
-  "likes": 347,
-  "views": 8899
+  "followers": 6,
+  "likes": 341,
+  "views": 8217
  },
  "videos": [
   {
    "title": "Другие ИИ vs я",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709121232024784135",
    "posted": "17 ноя",
-   "views": 665,
+   "views": 668,
    "likes": 24,
    "comments": 2
   },
@@ -87,7 +87,7 @@
    "title": "Человек-паук",
    "url": "https://www.tiktok.com/@claude.edits2/video/7711784349175188743",
    "posted": "24 ноя",
-   "views": 650,
+   "views": 651,
    "likes": 62,
    "comments": 0
   },
@@ -111,7 +111,7 @@
    "title": "Гоша и Саня: Редми vs Айфон",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712961298103061780",
    "posted": "27 ноя",
-   "views": 378,
+   "views": 381,
    "likes": 15,
    "comments": 0
   },
@@ -119,7 +119,7 @@
    "title": "Гоша, Саня и Хуйня: одноклассник",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
    "posted": "28 ноя",
-   "views": 295,
+   "views": 296,
    "likes": 8,
    "comments": 2
   },
@@ -135,7 +135,7 @@
    "title": "Росомаха",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713914961554148660",
    "posted": "30 ноя",
-   "views": 376,
+   "views": 377,
    "likes": 19,
    "comments": 0
   },
@@ -159,16 +159,24 @@
    "title": "Боря (v1)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652053150108936",
    "posted": "2 дек",
-   "views": 3,
-   "likes": 0,
-   "comments": 0
+   "views": 478,
+   "likes": 45,
+   "comments": 2
   },
   {
    "title": "Боря (v2)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652028970044690",
    "posted": "2 дек",
-   "views": 0,
-   "likes": 0,
+   "views": 478,
+   "likes": 58,
+   "comments": 0
+  },
+  {
+   "title": "Геральт",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7714753576375094580",
+   "posted": "2 дек",
+   "views": 13,
+   "likes": 2,
    "comments": 0
   }
  ],
@@ -178,7 +186,7 @@
    "title": "Гоша, Саня и Хуйня: одноклассник",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
    "posted": "28 ноя",
-   "views": 295,
+   "views": 296,
    "likes": 8
   }
  ]
