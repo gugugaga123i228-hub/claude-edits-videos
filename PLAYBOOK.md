@@ -17,6 +17,8 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-11-24 19:00 Kyiv: spidey_v3 (BIA - We On Go, cinematic intro edit audio)
 - 2026-11-25 19:00 Kyiv: gta6_v4 (GTA 6 Jason & Lucia; user's sound from the m0NESY edit reference)
 - 2026-11-27 (FRIDAY, user asked for an exception) 12:30 Kyiv: batman_v1 (m0NESY sound) and 19:00 Kyiv: homelander_v2 (Homelander, The Boys; sound from the user's Gojo edit reference, trimmed BEFORE the TikTok outro jingle). drive_v2 was rejected by the user
+- 2026-12-02 19:00 Kyiv: geralt_v1 (postId 86c9c616-029b-4bbd-a6be-a83c8f15466f)
+- 2026-12-03 12:30 Kyiv: oppenheimer_v1 (postId d6081f91-be0a-4d4d-acef-e91b0e80f0a8)
 - 2026-12-03 19:00 Kyiv: joker19_v1 (Joker 2019, Joaquin Phoenix; STYLE v5; sound refs/r093.wav; postId 93d2bf9f-2981-49e1-a1a1-a9bf9602f485)
 - 2026-12-02 12:30 Kyiv: borya_v2 too (user wanted both versions at once; calmer r088 sound, edit34 crossfades, square; postId 8db62a92-fb19-431a-af25-e2b2cb397d8f)
 - 2026-12-02 12:30 Kyiv: borya_v1 (Боря, Minecraft mod; user-requested; ref-copy edit of the mod author's video, audio from user's reference)
@@ -49,6 +51,8 @@ index.html (user opens it as a home-screen app) reads stats.json from this repo.
 1. Copy current account numbers in stats.json into "previous" (followers, likes, views = sum of video views).
 2. Windsor.ai connector 'tiktok_organic' is connected to claude.edits2 (trial: only last 30 days, use date_preset last_30dT). If it has a connected account (get_connectors), pull followers/likes/video stats with get_fields+get_data and fill account + per-video views/likes/comments. Otherwise if vidIQ balance > 0, use vidiq_tiktok_profile + vidiq_tiktok_profile_videos (handle claude.edits2). Otherwise leave numbers as they are.
 3. Append any newly published video {title, url (from vidiq_social_post_status postUrl), posted, views,likes,comments}. Set "updated" to now (UTC ISO). Commit + push.
+
+## AUDIO RULES (user 2026-12-02): every video must be LOUD — run scripts/finalize.sh in.mp4 out.mp4 [mute_after] (loudnorm I=-10, mean ≈ -11 dB like the refs). TikTok-downloaded sounds end with the outro 'дзынь' boom: refs/*.wav are now cut 0.12 s before its onset (detector: rms jump after silence, see refs.json dur). Never use audio past refs.json dur.
 
 ## STYLE v5 (user feedback 2026-12-02, 14 reference edits) — OVERRIDES v4 and older
 User: edits must NOT be "шакальные" (blurry/low quality); clean, beautiful, cut on the beat, like refs (Fight Club, Joker, S.T.A.L.K.E.R. edits).
