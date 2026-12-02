@@ -17,6 +17,8 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-11-24 19:00 Kyiv: spidey_v3 (BIA - We On Go, cinematic intro edit audio)
 - 2026-11-25 19:00 Kyiv: gta6_v4 (GTA 6 Jason & Lucia; user's sound from the m0NESY edit reference)
 - 2026-11-27 (FRIDAY, user asked for an exception) 12:30 Kyiv: batman_v1 (m0NESY sound) and 19:00 Kyiv: homelander_v2 (Homelander, The Boys; sound from the user's Gojo edit reference, trimmed BEFORE the TikTok outro jingle). drive_v2 was rejected by the user
+- 2026-12-06 (SUN) 12:30 Kyiv: neo_v3 (chaotic, r094; postId 6c48b410-af4c-43b6-b417-4e338ed53bb5)
+- 2026-12-05 (SAT) 20:00 Kyiv: skit_castle_v2 (postId 2bef85aa-1091-4940-892b-335fcecd102f) — Saturday skit is DONE, do not make another
 - 2026-12-04 (FRI) 19:00 Kyiv: skit_huynya_train (postId 833e9df9-cf4e-4c25-b758-b4443dd34126) — Friday skit is DONE, do not make another
 - 2026-12-02 19:00 Kyiv: geralt_v1 (postId 86c9c616-029b-4bbd-a6be-a83c8f15466f)
 - 2026-12-03 12:30 Kyiv: oppenheimer_v1 (postId d6081f91-be0a-4d4d-acef-e91b0e80f0a8)
