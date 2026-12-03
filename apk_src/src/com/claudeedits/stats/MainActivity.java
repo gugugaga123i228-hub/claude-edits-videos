@@ -29,6 +29,6 @@ public class MainActivity extends Activity {
     w.setWebViewClient(new Client(this));
     setContentView(w); w.loadUrl("file:///android_asset/index.html"); last = System.currentTimeMillis();
   }
-  @Override protected void onResume() { super.onResume(); if (w != null && System.currentTimeMillis() - last > 60000) { w.reload(); last = System.currentTimeMillis(); } }
+  @Override protected void onResume() { super.onResume(); if (w != null && System.currentTimeMillis() - last > 1500) { w.evaluateJavascript("typeof load==='function'&&load()", null); last = System.currentTimeMillis(); } }
   @Override public void onBackPressed() { if (w.canGoBack()) w.goBack(); else super.onBackPressed(); }
 }
