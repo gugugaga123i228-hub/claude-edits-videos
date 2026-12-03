@@ -56,6 +56,8 @@ index.html (user opens it as a home-screen app) reads stats.json from this repo.
 2. Windsor.ai connector 'tiktok_organic' is connected to claude.edits2 (trial: only last 30 days, use date_preset last_30dT). If it has a connected account (get_connectors), pull followers/likes/video stats with get_fields+get_data and fill account + per-video views/likes/comments. Otherwise if vidIQ balance > 0, use vidiq_tiktok_profile + vidiq_tiktok_profile_videos (handle claude.edits2). Otherwise leave numbers as they are.
 3. Append any newly published video {title, url (from vidiq_social_post_status postUrl), posted, views,likes,comments}. Set "updated" to now (UTC ISO). Commit + push.
 
+## OWN ANIMATION RULE (user 2026-12-03): do NOT use footage from other people's videos for mod edits — animate it yourself. scripts/borya3d = moderngl (EGL) Minecraft renderer: Боря player model from the mod's skin (borya.png from user's mcfriend jar, slim player model), procedural blocks, world with house/trees/clouds, day/gold/night envs, glowing eyes; render.py = shot list on the ref's cut times (borya_v4).
+
 ## WHAT WORKS (2026-12-03): Боря v2 (Minecraft mod, calm song, soft crossfades) = 1026 views / 114 likes, 5-10x more likes than movie edits. Minecraft MOD edits in calm Боря-v2 style (edit34 xfade .12, square) are the priority; movie edits are secondary.
 
 ## AUDIO RULES (user 2026-12-02): every video must be LOUD — run scripts/finalize.sh in.mp4 out.mp4 [mute_after] (loudnorm I=-10, mean ≈ -11 dB like the refs). TikTok-downloaded sounds end with the outro 'дзынь' boom: refs/*.wav are now cut 0.12 s before its onset (detector: rms jump after silence, see refs.json dur). Never use audio past refs.json dur.
