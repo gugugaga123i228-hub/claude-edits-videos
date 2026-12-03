@@ -50,6 +50,7 @@ A video that is 48 h old or more gets deleted if it has fewer than 10 likes OR f
 Neither TikTok's API, vidIQ nor Windsor can delete videos. So: if Claude in Chrome tools are available, open the video on tiktok.com (signed in as claude.edits2) and delete it via the ... menu; otherwise put it in stats.json "to_delete" [{title,url,posted,views,likes}] (the dashboard shows a red card) and remove entries once they no longer appear in Windsor data. Never delete a video younger than 48 h.
 
 ## Stats dashboard (do this EVERY run, even when the slot is pre-scheduled)
+- Each video in stats.json should carry 'created' (ISO UTC from Windsor video_create_datetime); the 'least popular' card only counts videos older than 48h.
 - The user views stats in the Android app ClaudeEditsStats.apk (apk_src/, WebView of stats.html that fetches stats.json from raw GitHub main). Just keep stats.json updated and pushed; rebuild the APK only if stats.html changes (android-sdk build: aapt2+javac+d8+apksigner, key in apk_src is not stored — use a new key only if user reinstalls).
 index.html (user opens it as a home-screen app) reads stats.json from this repo. Each run:
 1. Copy current account numbers in stats.json into "previous" (followers, likes, views = sum of video views).
