@@ -21,7 +21,8 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-12-05 (SAT) 20:00 Kyiv: skit_castle_v2 (postId 2bef85aa-1091-4940-892b-335fcecd102f) — Saturday skit is DONE, do not make another
 - 2026-12-04 (FRI) 19:00 Kyiv: skit_huynya_train (postId 833e9df9-cf4e-4c25-b758-b4443dd34126) — Friday skit is DONE, do not make another
 - 2026-12-02 19:00 Kyiv: geralt_v1 (postId 86c9c616-029b-4bbd-a6be-a83c8f15466f)
-- 2026-12-03 12:30 Kyiv: oppenheimer_v1 (postId d6081f91-be0a-4d4d-acef-e91b0e80f0a8)
+- 2026-12-03 12:30 Kyiv: create_aeronautics_v1 (postId f1604978-4e47-4001-9cb7-7c374d69a0fb)
+- 2026-12-07 (MON) 12:30 Kyiv: oppenheimer_v1 (moved; postId d6081f91-be0a-4d4d-acef-e91b0e80f0a8)
 - 2026-12-03 19:00 Kyiv: joker19_v1 (Joker 2019, Joaquin Phoenix; STYLE v5; sound refs/r093.wav; postId 93d2bf9f-2981-49e1-a1a1-a9bf9602f485)
 - 2026-12-02 12:30 Kyiv: borya_v2 too (user wanted both versions at once; calmer r088 sound, edit34 crossfades, square; postId 8db62a92-fb19-431a-af25-e2b2cb397d8f)
 - 2026-12-02 12:30 Kyiv: borya_v1 (Боря, Minecraft mod; user-requested; ref-copy edit of the mod author's video, audio from user's reference)
