@@ -41,6 +41,18 @@ def glass():
     a = np.zeros((16, 16, 4)); a[:] = (200, 230, 255, 40); a[0, :] = a[15, :] = a[:, 0] = a[:, 15] = (220, 240, 255, 255); a[3, 3:6] = a[4, 4:7] = (255, 255, 255, 200); return a
 def cloud():
     a = np.zeros((16, 16, 4)); a[:] = (255, 255, 255, 255); return a
+def birch():
+    a = noise((215, 215, 205), 8, seed=12)
+    for _ in range(9):
+        x, y = R.randint(0, 14), R.randint(0, 16); a[y, x:x+R.randint(1, 3)] = (40, 40, 40)
+    return a
+def tallgrass():
+    a = np.zeros((16, 16, 4))
+    for x in range(1, 15, 2):
+        h = R.randint(6, 15)
+        for y in range(16-h, 16): a[y, x] = (80 + R.randint(0, 40), 150 + R.randint(0, 40), 50, 255)
+    return a
+def snow(): return noise((240, 245, 250), 6, seed=13)
 def sword():
     a = np.zeros((16, 16, 4))
     for i in range(11): 
@@ -48,7 +60,7 @@ def sword():
     for i in range(4): a[11+i, 4-i] = (110, 80, 40, 255)
     a[10, 2:7] = (60, 60, 70, 255); a[8:13, 4] = (60, 60, 70, 255); return a
 TILES = {'grass_top': grass_top, 'grass_side': grass_side, 'dirt': dirt, 'log_side': log_side, 'log_top': log_top, 'leaves': leaves,
-         'planks': planks, 'stone': stone, 'flower': flower, 'glass': glass, 'sword': sword, 'cloud': cloud}
+         'planks': planks, 'stone': stone, 'flower': flower, 'glass': glass, 'sword': sword, 'cloud': cloud, 'birch': birch, 'tallgrass': tallgrass, 'snow': snow}
 def build():
     atlas = np.zeros((256, 256, 4), np.uint8); idx = {}
     for i, (k, f) in enumerate(TILES.items()):
