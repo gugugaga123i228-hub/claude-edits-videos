@@ -61,7 +61,8 @@ index.html (user opens it as a home-screen app) reads stats.json from this repo.
 
 ## WHAT WORKS (2026-12-03): Боря v2 (Minecraft mod, calm song, soft crossfades) = 1026 views / 114 likes, 5-10x more likes than movie edits. Minecraft MOD edits in calm Боря-v2 style (edit34 xfade .12, square) are the priority; movie edits are secondary.
 
-## AUDIO RULES (user 2026-12-02): every video must be LOUD — run scripts/finalize.sh in.mp4 out.mp4 [mute_after] (loudnorm I=-10, mean ≈ -11 dB like the refs). TikTok-downloaded sounds end with the outro 'дзынь' boom: refs/*.wav are now cut 0.12 s before its onset (detector: rms jump after silence, see refs.json dur). Never use audio past refs.json dur.
+## AUDIO RULES
+- AUDIO SEEK BUG: some TikTok mp4s go silent after a few seconds when cut with ffmpeg -ss. Decode the whole track to wav first, slice it in python, then check the rms of the final file for gaps. (user 2026-12-02): every video must be LOUD — run scripts/finalize.sh in.mp4 out.mp4 [mute_after] (loudnorm I=-10, mean ≈ -11 dB like the refs). TikTok-downloaded sounds end with the outro 'дзынь' boom: refs/*.wav are now cut 0.12 s before its onset (detector: rms jump after silence, see refs.json dur). Never use audio past refs.json dur.
 
 ## CHAOTIC variant (user 2026-12-02, Neo redo, refs u113/u114 Hellsing edits): when user asks 'резкий, хаотичный' — cuts every 0.2-0.4 s (MINCUT=0.18), speed ramps vmin .7 vmax 1.9 accent on every cut, punch .12, punch_blur .22, rgb 9, tr .05, bloom .22, tone .25 (configs/neo2.json). Default stays STYLE v5 clean.
 
