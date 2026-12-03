@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02T17:14:36Z",
+ "updated": "2026-12-03T10:33:54Z",
  "account": {
-  "followers": 10,
-  "likes": 446,
-  "videos": 21
+  "followers": 12,
+  "likes": 553,
+  "videos": 22
  },
  "previous": {
-  "followers": 6,
-  "likes": 341,
-  "views": 8217
+  "followers": 10,
+  "likes": 446,
+  "views": 9192
  },
  "videos": [
   {
    "title": "Другие ИИ vs я",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709121232024784135",
    "posted": "17 ноя",
-   "views": 668,
+   "views": 673,
    "likes": 24,
    "comments": 2
   },
@@ -31,7 +31,7 @@
    "title": "Как удивить вайбкодера",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709487925427211527",
    "posted": "18 ноя",
-   "views": 1114,
+   "views": 1115,
    "likes": 29,
    "comments": 1
   },
@@ -103,7 +103,7 @@
    "title": "Бэтмен",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712796649373830421",
    "posted": "27 ноя",
-   "views": 383,
+   "views": 384,
    "likes": 11,
    "comments": 0
   },
@@ -111,7 +111,7 @@
    "title": "Гоша и Саня: Редми vs Айфон",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712961298103061780",
    "posted": "27 ноя",
-   "views": 381,
+   "views": 383,
    "likes": 15,
    "comments": 0
   },
@@ -119,7 +119,7 @@
    "title": "Гоша, Саня и Хуйня: одноклассник",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
    "posted": "28 ноя",
-   "views": 296,
+   "views": 297,
    "likes": 8,
    "comments": 2
   },
@@ -127,7 +127,7 @@
    "title": "Тони Монтана",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713650951524977940",
    "posted": "29 ноя",
-   "views": 424,
+   "views": 432,
    "likes": 11,
    "comments": 0
   },
@@ -135,7 +135,7 @@
    "title": "Росомаха",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713914961554148660",
    "posted": "30 ноя",
-   "views": 377,
+   "views": 378,
    "likes": 19,
    "comments": 0
   },
@@ -143,7 +143,7 @@
    "title": "Супермен",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714017602653179157",
    "posted": "30 ноя",
-   "views": 389,
+   "views": 390,
    "likes": 14,
    "comments": 0
   },
@@ -151,7 +151,7 @@
    "title": "Максимус (Гладиатор)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714390162561617159",
    "posted": "1 дек",
-   "views": 343,
+   "views": 345,
    "likes": 14,
    "comments": 0
   },
@@ -159,24 +159,32 @@
    "title": "Боря (v1)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652053150108936",
    "posted": "2 дек",
-   "views": 478,
-   "likes": 45,
-   "comments": 2
+   "views": 828,
+   "likes": 63,
+   "comments": 3
   },
   {
    "title": "Боря (v2)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652028970044690",
    "posted": "2 дек",
-   "views": 478,
-   "likes": 58,
-   "comments": 0
+   "views": 1026,
+   "likes": 114,
+   "comments": 3
   },
   {
    "title": "Геральт",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714753576375094580",
    "posted": "2 дек",
-   "views": 13,
-   "likes": 2,
+   "views": 426,
+   "likes": 19,
+   "comments": 0
+  },
+  {
+   "title": "Create Aeronautics",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7715023149707889938",
+   "posted": "3 дек",
+   "views": 0,
+   "likes": 0,
    "comments": 0
   }
  ],
@@ -186,7 +194,7 @@
    "title": "Гоша, Саня и Хуйня: одноклассник",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
    "posted": "28 ноя",
-   "views": 296,
+   "views": 297,
    "likes": 8
   }
  ]
