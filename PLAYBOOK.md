@@ -22,6 +22,9 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-12-04 (FRI) 19:00 Kyiv: skit_huynya_train (postId 833e9df9-cf4e-4c25-b758-b4443dd34126) — Friday skit is DONE, do not make another
 - 2026-12-02 19:00 Kyiv: geralt_v1 (postId 86c9c616-029b-4bbd-a6be-a83c8f15466f)
 - 2026-12-03 12:30 Kyiv: create_aeronautics_v1 (postId f1604978-4e47-4001-9cb7-7c374d69a0fb)
+- 2026-12-04 (FRI) 12:30 Kyiv: mc_then_now_v2 (user asked for this extra Friday slot; postId 451800cc-75ab-485f-ad1a-826364bbe56c)
+- 2026-12-05 (SAT) 12:30 Kyiv: naval_battle_v3 (user asked for this extra Saturday slot; postId 3aff797f-cf23-4e77-8f0a-8fb2f64fc949)
+- 2026-12-07 (MON) 19:00 Kyiv: cataclysm_v2 (postId 0bbe36da-85d6-428d-a419-e044375f4967)
 - 2026-12-07 (MON) 12:30 Kyiv: oppenheimer_v1 (moved; postId d6081f91-be0a-4d4d-acef-e91b0e80f0a8)
 - 2026-12-03 19:00 Kyiv: joker19_v1 (Joker 2019, Joaquin Phoenix; STYLE v5; sound refs/r093.wav; postId 93d2bf9f-2981-49e1-a1a1-a9bf9602f485)
 - 2026-12-02 12:30 Kyiv: borya_v2 too (user wanted both versions at once; calmer r088 sound, edit34 crossfades, square; postId 8db62a92-fb19-431a-af25-e2b2cb397d8f)
