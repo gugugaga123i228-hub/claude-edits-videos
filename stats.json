@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T08:15:00Z",
+ "updated": "2026-12-11T15:31:07Z",
  "account": {
-  "followers": 331,
-  "likes": 10500,
+  "followers": 341,
+  "likes": 10800,
   "videos": 30
  },
  "previous": {
-  "followers": 111,
-  "likes": 3866,
-  "views": 41567
+  "followers": 331,
+  "likes": 10500,
+  "views": 81748
  },
  "videos": [
   {
@@ -123,19 +123,10 @@
    "title": "Гоша и Саня: Редми vs Айфон",
    "url": "https://www.tiktok.com/@claude.edits2/video/7712961298103061780",
    "posted": "27 ноя",
-   "views": 400,
+   "views": 401,
    "likes": 17,
    "comments": 0,
    "created": "2026-11-27T21:09:08"
-  },
-  {
-   "title": "Гоша, Саня и Хуйня: одноклассник",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
-   "posted": "28 ноя",
-   "views": 300,
-   "likes": 8,
-   "comments": 2,
-   "created": "2026-11-28T18:28:54"
   },
   {
    "title": "Тони Монтана",
@@ -177,18 +168,18 @@
    "title": "Боря (v1)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652053150108936",
    "posted": "2 дек",
-   "views": 3809,
-   "likes": 269,
-   "comments": 18,
+   "views": 3886,
+   "likes": 275,
+   "comments": 19,
    "created": "2026-12-02T10:30:03"
   },
   {
    "title": "Боря (v2)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652028970044690",
    "posted": "2 дек",
-   "views": 49901,
-   "likes": 7111,
-   "comments": 233,
+   "views": 50704,
+   "likes": 7211,
+   "comments": 234,
    "created": "2026-12-02T10:30:03"
   },
   {
@@ -204,9 +195,9 @@
    "title": "Create Aeronautics",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715023149707889938",
    "posted": "3 дек",
-   "views": 8389,
-   "likes": 1429,
-   "comments": 25,
+   "views": 8770,
+   "likes": 1501,
+   "comments": 31,
    "created": "2026-12-03T10:30:04"
   },
   {
@@ -222,7 +213,7 @@
    "title": "Майнкрафт тогда и сейчас",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715394240876088596",
    "posted": "4 дек",
-   "views": 456,
+   "views": 458,
    "likes": 20,
    "comments": 5,
    "created": "2026-12-04T10:30:03"
@@ -231,7 +222,7 @@
    "title": "Гоша, Саня и Хуйня: поезд",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715495363733507348",
    "posted": "4 дек",
-   "views": 437,
+   "views": 444,
    "likes": 18,
    "comments": 2,
    "created": "2026-12-04T17:02:29"
@@ -240,7 +231,7 @@
    "title": "Морской бой (Create Big Cannons)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715765331150654738",
    "posted": "5 дек",
-   "views": 440,
+   "views": 441,
    "likes": 19,
    "comments": 1,
    "created": "2026-12-05T10:30:03"
@@ -249,25 +240,16 @@
    "title": "Гоша, Саня и Хуйня: мама-статуя",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715881755634355477",
    "posted": "5 дек",
-   "views": 573,
+   "views": 582,
    "likes": 29,
    "comments": 1,
    "created": "2026-12-05T18:01:57"
   },
   {
-   "title": "Нео (Матрица)",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7716136376466558209",
-   "posted": "6 дек",
-   "views": 161,
-   "likes": 3,
-   "comments": 0,
-   "created": "2026-12-06T10:30:03"
-  },
-  {
    "title": "Зомби-апокалипсис (Biohazard)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7716878593678183688",
    "posted": "8 дек",
-   "views": 619,
+   "views": 623,
    "likes": 31,
    "comments": 0,
    "created": "2026-12-08T10:30:04"
@@ -276,7 +258,7 @@
    "title": "Боссы Cataclysm",
    "url": "https://www.tiktok.com/@claude.edits2/video/7716608312745282817",
    "posted": "7 дек",
-   "views": 379,
+   "views": 382,
    "likes": 11,
    "comments": 0,
    "created": "2026-12-07T17:01:21"
@@ -285,7 +267,7 @@
    "title": "Оппенгеймер",
    "url": "https://www.tiktok.com/@claude.edits2/video/7716507479487630610",
    "posted": "7 дек",
-   "views": 414,
+   "views": 417,
    "likes": 11,
    "comments": 1,
    "created": "2026-12-07T10:30:03"
@@ -294,27 +276,12 @@
    "title": "Боря v6 — всё что нас не убивает",
    "url": "https://www.tiktok.com/@claude.edits2/video/7716238305255329032",
    "posted": "6 дек",
-   "views": 6797,
-   "likes": 1165,
-   "comments": 27,
+   "views": 7394,
+   "likes": 1290,
+   "comments": 30,
    "created": "2026-12-06T17:05:28"
   }
  ],
- "note": "Данные: TikTok через Windsor.ai. Обновляется при каждой публикации (12:30 и 19:00, кроме пт и сб).",
- "to_delete": [
-  {
-   "title": "Гоша, Саня и Хуйня: одноклассник",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7713291101955788084",
-   "posted": "28 ноя",
-   "views": 300,
-   "likes": 8
-  },
-  {
-   "title": "Нео (Матрица)",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7716136376466558209",
-   "posted": "6 дек",
-   "views": 161,
-   "likes": 3
-  }
- ]
+ "note": "Данные: TikTok через vidIQ. Обновляется при каждой публикации.",
+ "to_delete": []
 }
