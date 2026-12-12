@@ -26,7 +26,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 - 2026-12-03 12:30 Kyiv: create_aeronautics_v1 (postId f1604978-4e47-4001-9cb7-7c374d69a0fb)
 - 2026-12-04 (FRI) 12:30 Kyiv: mc_then_now_v2 (user asked for this extra Friday slot; postId 451800cc-75ab-485f-ad1a-826364bbe56c)
 - 2026-12-05 (SAT) 12:30 Kyiv: naval_battle_v3 (user asked for this extra Saturday slot; postId 3aff797f-cf23-4e77-8f0a-8fb2f64fc949)
-- 2026-12-13 (SUN) 12:30 Kyiv: sonic4_v3 (r081 song; postId TBD)
+- 2026-12-13 (SUN) 12:30 Kyiv: sonic4_v3 (r081 song; postId b2e374cd-5bc7-46b9-8146-9d21d5ec993a)
 - 2026-12-12 (SAT) 19:00 Kyiv: sonic4_v2 (r096 song) (extra slot the user asked for; the Saturday 20:00 skit still runs; postId 23fd43d8-d9a3-4db5-8b10-e75b5956b035)
 - 2026-12-06 (SUN) 19:00 Kyiv: borya_v6 (postId f625c400-8bcd-47e0-9575-164c51eee69c)
 - 2026-12-07 (MON) 19:00 Kyiv: cataclysm_v2 (postId 0bbe36da-85d6-428d-a419-e044375f4967)
