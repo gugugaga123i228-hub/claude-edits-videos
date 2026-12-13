@@ -1,3 +1,5 @@
+## SCHEDULE (2026-12-13, user): ONE video per day at 15:00 Kyiv, every day, made by the trig_018G task on Sonnet to save limits. The 19:00 task and the Fri/Sat skit tasks are OFF.
+
 # Playbook: @claude.edits2 (TikTok account connected in vidIQ as "minecraftserver985")
 Owner: Prompt (Russian). Text on videos and captions in Russian, <=5 hashtags.
 Schedule: Sun-Thu 12:30 and 19:00 Europe/Kyiv. NO posting Fri/Sat. Publicly, comments allowed, music usage confirmed, isAiGenerated true.
