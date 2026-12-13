@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-12T16:31:46Z",
+ "updated": "2026-12-13T10:39:10Z",
  "account": {
-  "followers": 362,
-  "likes": 11300,
-  "videos": 31
+  "followers": 369,
+  "likes": 11600,
+  "videos": 33
  },
  "previous": {
-  "followers": 341,
-  "likes": 10800,
-  "views": 83175
+  "followers": 362,
+  "likes": 11300,
+  "views": 87346
  },
  "videos": [
   {
    "title": "Другие ИИ vs я",
    "url": "https://www.tiktok.com/@claude.edits2/video/7709121232024784135",
    "posted": "17 ноя",
-   "views": 765,
+   "views": 775,
    "likes": 26,
    "comments": 2,
    "created": "2026-11-17T12:47:51"
@@ -132,7 +132,7 @@
    "title": "Тони Монтана",
    "url": "https://www.tiktok.com/@claude.edits2/video/7713650951524977940",
    "posted": "29 ноя",
-   "views": 451,
+   "views": 452,
    "likes": 11,
    "comments": 0,
    "created": "2026-11-29T17:45:16"
@@ -168,8 +168,8 @@
    "title": "Боря (v1)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652053150108936",
    "posted": "2 дек",
-   "views": 4088,
-   "likes": 292,
+   "views": 4198,
+   "likes": 298,
    "comments": 19,
    "created": "2026-12-02T10:30:03"
   },
@@ -177,9 +177,9 @@
    "title": "Боря (v2)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7714652028970044690",
    "posted": "2 дек",
-   "views": 52243,
-   "likes": 7404,
-   "comments": 236,
+   "views": 52938,
+   "likes": 7469,
+   "comments": 241,
    "created": "2026-12-02T10:30:03"
   },
   {
@@ -195,9 +195,9 @@
    "title": "Create Aeronautics",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715023149707889938",
    "posted": "3 дек",
-   "views": 9672,
-   "likes": 1633,
-   "comments": 33,
+   "views": 10434,
+   "likes": 1747,
+   "comments": 36,
    "created": "2026-12-03T10:30:04"
   },
   {
@@ -222,8 +222,8 @@
    "title": "Гоша, Саня и Хуйня: поезд",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715495363733507348",
    "posted": "4 дек",
-   "views": 460,
-   "likes": 18,
+   "views": 464,
+   "likes": 19,
    "comments": 2,
    "created": "2026-12-04T17:02:29"
   },
@@ -231,7 +231,7 @@
    "title": "Морской бой (Create Big Cannons)",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715765331150654738",
    "posted": "5 дек",
-   "views": 448,
+   "views": 453,
    "likes": 19,
    "comments": 1,
    "created": "2026-12-05T10:30:03"
@@ -240,55 +240,73 @@
    "title": "Гоша, Саня и Хуйня: мама-статуя",
    "url": "https://www.tiktok.com/@claude.edits2/video/7715881755634355477",
    "posted": "5 дек",
-   "views": 596,
+   "views": 603,
    "likes": 29,
    "comments": 1,
    "created": "2026-12-05T18:01:57"
   },
   {
-   "title": "Зомби-апокалипсис (Biohazard)",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7716878593678183688",
-   "posted": "8 дек",
-   "views": 630,
-   "likes": 31,
-   "comments": 0,
-   "created": "2026-12-08T10:30:04"
-  },
-  {
-   "title": "Боссы Cataclysm",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7716608312745282817",
-   "posted": "7 дек",
-   "views": 390,
-   "likes": 11,
-   "comments": 0,
-   "created": "2026-12-07T17:01:21"
+   "title": "Боря v6 — всё что нас не убивает",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7716238305255329032",
+   "posted": "6 дек",
+   "views": 8848,
+   "likes": 1548,
+   "comments": 33,
+   "created": "2026-12-06T17:05:28"
   },
   {
    "title": "Оппенгеймер",
    "url": "https://www.tiktok.com/@claude.edits2/video/7716507479487630610",
    "posted": "7 дек",
-   "views": 419,
+   "views": 427,
    "likes": 11,
    "comments": 1,
    "created": "2026-12-07T10:30:03"
   },
   {
-   "title": "Боря v6 — всё что нас не убивает",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7716238305255329032",
-   "posted": "6 дек",
-   "views": 8480,
-   "likes": 1492,
-   "comments": 33,
-   "created": "2026-12-06T17:05:28"
+   "title": "Боссы Cataclysm",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7716608312745282817",
+   "posted": "7 дек",
+   "views": 394,
+   "likes": 11,
+   "comments": 0,
+   "created": "2026-12-07T17:01:21"
   },
   {
-   "title": "Гоша, Саня и Хуйня: физра",
-   "url": "https://www.tiktok.com/@claude.edits2/video/7718094259580144904",
-   "posted": "11 дек",
-   "views": 376,
-   "likes": 6,
-   "comments": 1,
-   "created": "2026-12-11T17:07:42"
+   "title": "Зомби-апокалипсис (Biohazard)",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7716878593678183688",
+   "posted": "8 дек",
+   "views": 637,
+   "likes": 32,
+   "comments": 0,
+   "created": "2026-12-08T10:30:04"
+  },
+  {
+   "title": "Соник 4 (Шэдоу, Наклз, Эми)",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7718465258674769159",
+   "posted": "12 дек",
+   "views": 354,
+   "likes": 14,
+   "comments": 0,
+   "created": "2026-12-12T17:07:06"
+  },
+  {
+   "title": "Соник 4 (трейлер)",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7718465479626525973",
+   "posted": "12 дек",
+   "views": 368,
+   "likes": 18,
+   "comments": 0,
+   "created": "2026-12-12T17:08:04"
+  },
+  {
+   "title": "Гоша, Саня и Хуйня: столовая",
+   "url": "https://www.tiktok.com/@claude.edits2/video/7718480600121822465",
+   "posted": "12 дек",
+   "views": 359,
+   "likes": 19,
+   "comments": 0,
+   "created": "2026-12-12T18:06:45"
   }
  ],
  "note": "Данные: TikTok через vidIQ. Обновляется при каждой публикации.",
