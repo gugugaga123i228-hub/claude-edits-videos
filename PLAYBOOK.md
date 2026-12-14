@@ -1,3 +1,5 @@
+## RESERVED (2026-12-14): the user will give a song for an Invincible (Неуязвимый) edit. The automatic task must NOT make Invincible itself; it gets made by hand in chat.
+
 ## SCHEDULE (2026-12-13, user): ONE video per day at 15:00 Kyiv, every day, made by the trig_018G task on Sonnet to save limits. The 19:00 task and the Fri/Sat skit tasks are OFF.
 
 # Playbook: @claude.edits2 (TikTok account connected in vidIQ as "minecraftserver985")
