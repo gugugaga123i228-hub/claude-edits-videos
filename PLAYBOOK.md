@@ -16,6 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2026-12-18 (FRI) 15:00 Kyiv: tyler_v2 (anime-intro trend; postId 24067f32-83f6-4f29-8da7-30191f6081c9) — already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-15 (TUE) 15:00 Kyiv: invincible_v2 (song the user asked for) (already SCHEDULED in vidIQ, do NOT make a new video for these slots — just exit with a short note):
 - 2026-11-23 12:30 Kyiv: tyler_v1 (Tyler Durden; user's own song)
 - 2026-11-25 12:30 Kyiv: joker_v4 (Lthiago - Montagem da Chupeta)
