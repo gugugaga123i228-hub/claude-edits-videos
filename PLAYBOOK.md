@@ -127,3 +127,4 @@ Before any edit from a reference: analyse it IN FULL and report to the user befo
 - frame strips at every transition to see HOW it is made.
 Be honest: I see frames + numbers, I do not hear music. Every cut/effect/speed change must sit on a beat/kick; drops get the strongest treatment.
 After rendering: re-check the result the same way (cut times vs beats, stills at each transition) and fix before sending.
+- TRAINER MEME ("Что говорит тренер / что слышит клиент", spidey_v5): this trend is ONLY for Spider-Man (the user said so). Never reuse it for other characters.
