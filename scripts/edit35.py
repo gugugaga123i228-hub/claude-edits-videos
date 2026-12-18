@@ -191,6 +191,9 @@ def render(n):
         if c[7]:
             k = math.exp(-lt/CFG.get('punch_tau', 0.07)); z *= 1 + CFG.get('punch', 0.09)*k; s = max(s, CFG.get('punch_blur', 0.10)*k)
         z *= 1 + CFG.get('drift', 0.05)*min(1, lt/max(0.3, c[1]-c[0]))
+        for za, zb, zc, z0k, z1k in CFG.get('zoomkeys', []):  # push-in a->b (ease-out), hold to c
+            if za <= t < zc:
+                u = min(1.0, (t-za)/(zb-za)); u = 1-(1-u)**2; z *= z0k + (z1k-z0k)*u
         for b in ACC:
             e = t - b
             if 0 <= e < 0.35:
