@@ -119,3 +119,11 @@ User: edits must NOT be "шакальные" (blurry/low quality); clean, beauti
 4. scripts/edit30.py out.json preview.jpg preview -> check every tile has the character -> render.
 
 Stats source: Windsor get_data fields account [username,total_followers_count,total_likes,videos_count] (date_preset last_7dT) and video [video_id,video_caption,video_create_datetime,video_views_count,video_likes,video_comments] (last_30dT). Also rebuild stats.html FALLBACK block with the same JSON.
+
+## REFERENCE ANALYSIS FIRST (user rule, Dec 18)
+Before any edit from a reference: analyse it IN FULL and report to the user before editing:
+- per-frame metrics (scripts: optical flow dx/dy/zoom, brightness, saturation, sharpness) -> cuts, flashes, zooms, shake, speed ramps, colour;
+- beat grid + kick onsets -> where each cut/effect sits relative to the music;
+- frame strips at every transition to see HOW it is made.
+Be honest: I see frames + numbers, I do not hear music. Every cut/effect/speed change must sit on a beat/kick; drops get the strongest treatment.
+After rendering: re-check the result the same way (cut times vs beats, stills at each transition) and fix before sending.
