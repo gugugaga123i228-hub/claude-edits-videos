@@ -76,6 +76,10 @@ def crop(i, f, ts):
     cx = 0.6*cx + 0.4*c[4]
     x = min(max(cx*w, cw/2), w-cw/2); x0 = int(round(x-cw/2))
     g = f[:, x0:x0+int(round(cw))]
+    ch = int(round(cw*H/W))
+    if g.shape[0] > ch:  # tall source: crop vertically (srcs[si][3] = cy, default 0.5)
+        cy = SRCS[si][3] if len(SRCS[si]) > 3 else 0.5
+        y0 = int(min(max(cy*h - ch/2, 0), h - ch)); g = g[y0:y0+ch]
     g = cv2.resize(g, (W, H), interpolation=cv2.INTER_AREA if g.shape[1] >= W else cv2.INTER_LANCZOS4)
     sh = CFG.get('sharp', 0.35); bl = cv2.GaussianBlur(g, (0, 0), 1.2); return cv2.addWeighted(g, 1+sh, bl, -sh, 0)
 
