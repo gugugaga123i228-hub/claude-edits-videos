@@ -89,7 +89,7 @@ index.html (user opens it as a home-screen app) reads stats.json from this repo.
 Rejected sources: Alex's Caves announcement (mostly book pages and dark caves) and the Toxic Caves preview (soft).
 
 ## STYLE v6 (2026-12-18, the user's CapCut references): the default look for new edits. Render with scripts/edit35.py (edit34 plus fx). Base settings: glow 0.2-0.3 (a blurred duplicate screen-blended over the frame, extra on accent cuts); flash 0.35 (white, or red [40,40,255] for villains) on accent cuts; shake 0.3-0.4; punch 0.07; rgb 3; wipe_every 4 with wipe_dur 0.2 (circle and diagonal mask reveals); xfade 0 (hard cuts on the beat); speed ramps vmin 0.85 / vmax 1.3-1.5. Cut every 1-2 beats. This replaces the old ban on shake and flashes. 'whiteout' [[a,b,c]] fades to white (used for the anime-intro -> edit trend).
-TREND FORMAT (tyler_v2): an anime meme intro (the user's clean clip, retimed to the reference audio), a whiteout, then the character edit cut on the reference's cut times. The sound comes from the TikTok reference, cut before the jingle.
+TREND FORMAT (tyler_v2): an anime meme intro (the user's clean clip, retimed to the reference audio), a whiteout, then the character edit with hard cuts on EVERY beat of a strict kick grid, like invincible_v2. Copying the reference's cut times was rejected as 'not on the beat'. The sound comes from the TikTok reference, cut before the jingle.
 
 ## STYLE v5 (user feedback 2026-12-02, 14 reference edits) — OVERRIDES v4 and older
 User: edits must NOT be "шакальные" (blurry/low quality); clean, beautiful, cut on the beat, like refs (Fight Club, Joker, S.T.A.L.K.E.R. edits).
