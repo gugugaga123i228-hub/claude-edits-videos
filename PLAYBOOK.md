@@ -68,6 +68,9 @@ Third character since 2026-11-28: ХУЙНЯ — a creepy tall black spindly cre
 A video that is 48 h old or more gets deleted if it has fewer than 10 likes OR fewer than 200 views (even 100k views with <10 likes = delete).
 Neither TikTok's API, vidIQ nor Windsor can delete videos. So: if Claude in Chrome tools are available, open the video on tiktok.com (signed in as claude.edits2) and delete it via the ... menu; otherwise put it in stats.json "to_delete" [{title,url,posted,views,likes}] (the dashboard shows a red card) and remove entries once they no longer appear in Windsor data. Never delete a video younger than 48 h.
 
+## ANDROID APP v2 "ИИ-эдиты" (ClaudeEdits.apk, 2026-12-22; replaces ClaudeEditsStats.apk)
+EVERY run, after stats.json is updated: `python3 scripts/app_update.py --map TIKTOK_ID=videos/FILE.mp4` for each newly posted video (makes its preview in app/v, cover in app/c, growth history and the plan from the Pre-made queue), then commit stats.json + app/. With the raw output of vidiq_tiktok_my_post_analytics (limit 50) saved to a file, `--analytics FILE` updates stats.json too. Put a nice Russian title of a queued video in app/titles.json. The interface is app/index.html: raise the number in <!--ui:N--> and push, phones pick it up on the next start. APK source: apk_src (build.sh; the signing key is not in this repo).
+
 ## Stats dashboard (do this EVERY run, even when the slot is pre-scheduled)
 - Each video in stats.json should carry 'created' (ISO UTC from Windsor video_create_datetime); the 'least popular' card only counts videos older than 48h.
 - The user views stats in the Android app ClaudeEditsStats.apk (apk_src/, WebView of stats.html that fetches stats.json from raw GitHub main). Just keep stats.json updated and pushed; rebuild the APK only if stats.html changes (android-sdk build: aapt2+javac+d8+apksigner, key in apk_src is not stored — use a new key only if user reinstalls).
