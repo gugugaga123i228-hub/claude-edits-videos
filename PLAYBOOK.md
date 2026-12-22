@@ -136,3 +136,6 @@ After rendering: re-check the result the same way (cut times vs beats, stills at
 
 ## 3D EDIT MADE BY CODE (opus56_v1, 2026-12-22)
 Original voxel robot "Opus 5.6" (graphite, ember cape, light sword) vs old "5.5", rendered with Blender (pip bpy) + Cycles 1080p 4 samples 1 bounce + OIDN (~10 s/frame, 2 CPUs). scripts/opus3d: lib.py (rig, materials), shots.py (scenes; `pv` = previews, `r NAME` = final), comp.py (bounces, motion blur, flash, bloom, grade, song). Structure and music from the user's reference r9: X > Y on black, white drop 5.97, a cut every 0.37 s with a blurred bounce. NOT approved for publishing yet.
+
+## LABEL EDIT (superman_homelander_v1, 2026-12-22)
+Live-action footage, faces untouched, name labels tracked above the head (Superman 2025 = GPT-6.3 Astra, Homelander = Opus 5.6). Same song and grid as opus56_v1. User rule: moments where Homelander kills are GREY. scripts/label_edit: plan.py (shots), ext.py (cut), track.py (CSRT head tracking), comp.py. Sources: YouTube q647B2S7908, MXf1bWU1weM, WKGn2GmNbVA, EUs1Q9PVMQQ. NOT approved for publishing yet.
