@@ -1,6 +1,7 @@
 """Builds everything the Android app needs. Run after stats.json changed:
-  python3 scripts/app_update.py [--analytics FILE] [--map TIKTOK_ID=videos/x.mp4 ...]
+  python3 scripts/app_update.py [--comments TIKTOK_ID FILE] [--analytics FILE] [--map TIKTOK_ID=videos/x.mp4 ...]
 --analytics: raw JSON of vidiq_tiktok_my_post_analytics (limit 50): refreshes numbers, shares and new videos in stats.json.
+--comments: text output of vidiq_tiktok_comment_list, replaces the comments of that video (names of other people are dropped).
 --map: which repo file a posted video is (needed once per new video, gives it a playable preview in the feed).
 Then commit app/ and stats.json."""
 import json,re,subprocess,sys,os,datetime as D
@@ -26,6 +27,17 @@ else: snap={}
 for a in A:
     if '=' in a and a.split('=')[0].isdigit(): i,f=a.split('=');M[i]=f
 json.dump(M,open('app/map.json','w'),indent=0)
+COM=json.load(open('app/comments.json')) if os.path.exists('app/comments.json') else {}
+for k,a in enumerate(A):
+    if a=='--comments':
+        L=[]
+        for m in re.finditer(r'^- "(.*?)" \((\d+) likes, (\d+) replies, (\d{4}-\d\d-\d\d)(.*?)\)$',open(A[k+2]).read(),re.M|re.S):
+            t=re.sub(r'@\S+','',m[1]).strip()
+            if t: L.append([t[:300],int(m[2]),int(m[3]),m[4],int('liked by creator' in m[5])])
+        if L: COM[A[k+1]]=sorted(L,key=lambda c:(-c[1],-c[2]))[:25]
+        json.dump(COM,open('app/comments.json','w'),ensure_ascii=False,indent=0)
+def enc(f,o):
+    subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-vf',"scale='min(720,iw)':-2",'-c:v','libx264','-preset','slow','-crf','27','-maxrate','1500k','-bufsize','3000k','-pix_fmt','yuv420p','-c:a','aac','-b:a','112k','-movflags','+faststart',o],check=True)
 def cat(t):
     t=t.lower()
     if re.search('гоша|саня|хуйн',t):return 'skit'
@@ -39,7 +51,7 @@ for v in S['videos']:
     f=M.get(i)
     if f and os.path.exists(f):
         o=f'app/v/{i}.mp4';c=f'app/c/{i}.jpg'
-        if not os.path.exists(o): subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-vf',"scale='min(720,iw)':-2",'-c:v','libx264','-preset','slow','-crf','27','-maxrate','1500k','-bufsize','3000k','-pix_fmt','yuv420p','-c:a','aac','-b:a','112k','-movflags','+faststart',o],check=True)
+        if not os.path.exists(o): enc(f,o)
         if not os.path.exists(c):
             d=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
             subprocess.run(['ffmpeg','-v','error','-y','-ss',str(d*.45),'-i',f,'-vf','thumbnail=40,scale=360:-2','-frames:v','1','-q:v','4',c],check=True)
@@ -64,12 +76,19 @@ if os.path.exists('app/app.json'):
 for i,l in snap.items():
     for x in l:VH.setdefault(i,{})[x[0]]=x
 # plan: future lines of "Pre-made queue" in PLAYBOOK.md
-Q=[];pb=open('PLAYBOOK.md').read();TI=json.load(open('app/titles.json')) if os.path.exists('app/titles.json') else {}
+Q=[];keep=set();pb=open('PLAYBOOK.md').read();TI=json.load(open('app/titles.json')) if os.path.exists('app/titles.json') else {}
 for m in re.finditer(r'^- (\d{4}-\d\d-\d\d) \(\w+\) (\d\d:\d\d) Kyiv: (\w+)',pb,re.M):
     at=f'{m[1]}T{m[2]}:00+02:00'
     if D.datetime.fromisoformat(at)>D.datetime.now(D.timezone.utc):
         f=f'videos/{m[3]}.mp4';c=f'app/c/{m[3]}.jpg'
         if os.path.exists(f) and not os.path.exists(c): subprocess.run(['ffmpeg','-v','error','-y','-ss','6','-i',f,'-vf','scale=360:-2','-frames:v','1','-q:v','4',c])
-        Q.append({'at':at,'title':TI.get(m[3],m[3]),'c':m[3] if os.path.exists(c) else None})
-json.dump({'media':media,'hist':[H[k] for k in sorted(H)],'vh':{i:[l[k] for k in sorted(l)][-30:] for i,l in VH.items() if i in media},'queue':sorted(Q,key=lambda q:q['at']),'slot':'15:00'},open('app/app.json','w'),ensure_ascii=False,separators=(',',':'))
+        ti=TI.get(m[3],m[3]);ti=ti if isinstance(ti,dict) else {'title':ti};q={'at':at,'title':ti['title'],'caption':ti.get('caption',''),'c':m[3] if os.path.exists(c) else None}
+        if os.path.exists(f):   # upcoming video: numeric preview id 9+date+time, removed after it is out
+            q['v']='9'+re.sub(r'\D','',m[1]+m[2]);keep.add(q['v']);q['file']=f;o=f"app/v/{q['v']}.mp4"
+            if not os.path.exists(o) or os.path.getmtime(o)<os.path.getmtime(f): enc(f,o)
+            q['dur']=round(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f])))
+        Q.append(q)
+for x in os.listdir('app/v'):
+    if re.match(r'9\d{12}\.mp4$',x) and x[:-4] not in keep: os.remove('app/v/'+x)
+json.dump({'com':{i:c for i,c in COM.items() if i in media},'media':media,'hist':[H[k] for k in sorted(H)],'vh':{i:[l[k] for k in sorted(l)][-30:] for i,l in VH.items() if i in media},'queue':sorted(Q,key=lambda q:q['at']),'slot':'15:00'},open('app/app.json','w'),ensure_ascii=False,separators=(',',':'))
 print(len(S['videos']),'videos,',sum('v' in m for m in media.values()),'with preview,',len(H),'days of history, queue',len(Q),'| no preview:',[v['title'] for v in S['videos'] if 'v' not in media[vid(v['url'])]])

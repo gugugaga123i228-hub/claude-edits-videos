@@ -56,7 +56,7 @@ public class Main extends Activity {
     @JavascriptInterface public void share(String t) { startActivity(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, t), null)); }
     @JavascriptInterface public void copy(String t) { ((ClipboardManager) getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("text", t)); }
     @JavascriptInterface public void tick() { runOnUiThread(new Runnable() { public void run() { w.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS); } }); }
-    @JavascriptInterface public String ver() { return "2.1"; }
+    @JavascriptInterface public String ver() { return "2.2"; }
     @JavascriptInterface public int cache() { return (int) (Net.size(Main.this) >> 20); }
     @JavascriptInterface public void clear() { File[] a = Net.dir(Main.this).listFiles(); if (a != null) for (File f : a) f.delete(); }
     @JavascriptInterface public boolean notif() { return sp().getBoolean("n", false) && (Build.VERSION.SDK_INT < 33 || checkSelfPermission("android.permission.POST_NOTIFICATIONS") == PackageManager.PERMISSION_GRANTED); }
