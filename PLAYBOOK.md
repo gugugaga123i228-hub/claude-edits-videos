@@ -142,3 +142,6 @@ Original voxel robot "Opus 5.6" (graphite, ember cape, light sword) vs old "5.5"
 Live-action footage, faces untouched, name labels tracked above the head (Superman 2025 = GPT-6.3 Astra, Homelander = Opus 5.6). Same song and grid as opus56_v1. User rule: moments where Homelander kills are GREY. scripts/label_edit: plan.py (shots), ext.py (cut), track.py (CSRT head tracking), comp.py. Sources: YouTube q647B2S7908, MXf1bWU1weM, WKGn2GmNbVA, EUs1Q9PVMQQ. NOT approved for publishing yet.
 
 - ENDINGS (user, Dec 22): the end must not be abrupt. Extend the song by looping a bar, fade it out over ~2.5 s with a low-pass, slow the last shot and fade it to black, then the end text fades in and out.
+
+## PUSH EDIT (connor_v1, 2026-12-22), Detroit: Become Human
+Copies the user's reference r8 (116.5 BPM, long shots to the 5.15 drop, then a cut every 0.515 s). scripts/push_edit: plan.py (shots), ext.py (cuts with 0.13 s handles, speed ramps), comp.py (transitions centred on the beat: push with both clips on screen, zoom through, spin, strip from the top, window that grows into the drop). Song looped by 4 beats and faded for a soft end. Sources: YouTube nYmRzhWRPmg, tPelXdxKXho, kVHg2g2om6o, 5NnJcEp3bZ0. NOT approved for publishing yet.
