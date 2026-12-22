@@ -145,3 +145,4 @@ Live-action footage, faces untouched, name labels tracked above the head (Superm
 
 ## PUSH EDIT (connor_v1, 2026-12-22), Detroit: Become Human
 Copies the user's reference r8 (116.5 BPM, long shots to the 5.15 drop, then a cut every 0.515 s). scripts/push_edit: plan.py (shots), ext.py (cuts with 0.13 s handles, speed ramps), comp.py (transitions centred on the beat: push with both clips on screen, zoom through, spin, strip from the top, window that grows into the drop). Song looped by 4 beats and faded for a soft end. Sources: YouTube nYmRzhWRPmg, tPelXdxKXho, kVHg2g2om6o, 5NnJcEp3bZ0. NOT approved for publishing yet.
+- END CARD (user, Dec 22): always use the old watermark card "ИИ-ЭДИТЫ / @claude.edits2" on the plum gradient, faded in softly over the blurred last shot (see scripts/push_edit/comp.py). No custom question cards unless asked. connor_v2 = 2 coin shots + this card.
