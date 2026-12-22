@@ -133,3 +133,6 @@ Before any edit from a reference: analyse it IN FULL and report to the user befo
 Be honest: I see frames + numbers, I do not hear music. Every cut/effect/speed change must sit on a beat/kick; drops get the strongest treatment.
 After rendering: re-check the result the same way (cut times vs beats, stills at each transition) and fix before sending.
 - TRAINER MEME ("Что говорит тренер / что слышит клиент", spidey_v5): this trend is ONLY for Spider-Man (the user said so). Never reuse it for other characters.
+
+## 3D EDIT MADE BY CODE (opus56_v1, 2026-12-22)
+Original voxel robot "Opus 5.6" (graphite, ember cape, light sword) vs old "5.5", rendered with Blender (pip bpy) + Cycles 1080p 4 samples 1 bounce + OIDN (~10 s/frame, 2 CPUs). scripts/opus3d: lib.py (rig, materials), shots.py (scenes; `pv` = previews, `r NAME` = final), comp.py (bounces, motion blur, flash, bloom, grade, song). Structure and music from the user's reference r9: X > Y on black, white drop 5.97, a cut every 0.37 s with a blurred bounce. NOT approved for publishing yet.
