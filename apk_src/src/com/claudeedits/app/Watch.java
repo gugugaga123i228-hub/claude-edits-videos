@@ -10,7 +10,7 @@ public class Watch extends JobService {
   @Override public boolean onStartJob(final JobParameters p) { new Thread() { public void run() { try { check(); } catch (Exception e) { } jobFinished(p, false); } }.start(); return true; }
   @Override public boolean onStopJob(JobParameters p) { return true; }
   void check() throws Exception {
-    SharedPreferences s = getSharedPreferences("s", 0); JSONObject o = new JSONObject(new String(Net.all(new FileInputStream(Net.data(this, "stats.json"))), "UTF-8")); String up = o.optString("updated"); if (up.equals(s.getString("up", ""))) return;
+    SharedPreferences s = getSharedPreferences("s", 0); JSONObject o = new JSONObject(new String(Net.all(Net.json(this, "stats.json")), "UTF-8")); String up = o.optString("updated"); if (up.equals(s.getString("up", ""))) return;
     JSONObject old = new JSONObject(s.getString("v", "{}")), nw = new JSONObject(); JSONArray a = o.getJSONArray("videos"); boolean first = old.length() == 0; int id = 10;
     int f = o.getJSONObject("account").optInt("followers"), pf = s.getInt("f", f);
     for (int i = 0; i < a.length(); i++) {

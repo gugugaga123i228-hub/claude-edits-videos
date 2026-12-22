@@ -9,7 +9,7 @@ class Net {
   static void get(String u, File to) throws IOException {
     HttpURLConnection h = (HttpURLConnection) new URL(u).openConnection(); h.setConnectTimeout(9000); h.setReadTimeout(20000); h.setUseCaches(false);
     if (h.getResponseCode() != 200) { h.disconnect(); throw new IOException("http"); }
-    File t = File.createTempFile("d", null, to.getParentFile());
+    File t = File.createTempFile("part", ".tmp", to.getParentFile());
     try (InputStream i = h.getInputStream(); OutputStream o = new FileOutputStream(t)) { byte[] b = new byte[32768]; int n; while ((n = i.read(b)) > 0) o.write(b, 0, n); }
     catch (IOException e) { t.delete(); throw e; }
     if (h.getContentLength() > 0 && t.length() != h.getContentLength()) { t.delete(); throw new IOException("short"); }
@@ -24,9 +24,11 @@ class Net {
   }
   static File data(Context c, String name) throws IOException {
     File f = new File(c.getFilesDir(), name);
-    try { get(RAW + (name.equals("stats.json") ? "" : "app/") + name + "?" + System.currentTimeMillis() / 60000, f); } catch (IOException e) { if (!f.exists()) throw e; }
+    try { get(RAW + (name.equals("stats.json") ? "" : "app/") + name + "?" + System.currentTimeMillis() / 60000, f); } catch (Exception e) { if (!f.exists()) return null; }
     return f;
   }
+  /** Fresh from the network, else the last saved copy, else the copy packed into the APK. */
+  static InputStream json(Context c, String name) throws IOException { File f = data(c, name); return f != null ? new FileInputStream(f) : c.getAssets().open(name); }
   static long size(Context c) { long s = 0; File[] a = dir(c).listFiles(); if (a != null) for (File f : a) s += f.length(); return s; }
   static synchronized void trim(Context c) {
     File[] a = dir(c).listFiles(); if (a == null) return; long s = size(c); if (s < 220L << 20) return;

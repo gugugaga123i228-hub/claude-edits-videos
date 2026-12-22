@@ -27,11 +27,11 @@ public class Main extends Activity {
       Uri u = r.getUrl(); if (!"app.local".equals(u.getHost())) return null; String p = u.getPath().substring(1); Map<String, String> h = new HashMap<>(); h.put("Cache-Control", "no-store");
       try {
         if (p.isEmpty() || p.equals("index.html")) return new WebResourceResponse("text/html", "utf-8", 200, "OK", h, new ByteArrayInputStream(ui()));
-        if (p.equals("stats.json") || p.equals("app.json")) return new WebResourceResponse("application/json", "utf-8", 200, "OK", h, new FileInputStream(Net.data(Main.this, p)));
+        if (p.equals("stats.json") || p.equals("app.json")) return new WebResourceResponse("application/json", "utf-8", 200, "OK", h, Net.json(Main.this, p));
         if (p.equals("ava.png")) return new WebResourceResponse("image/png", null, 200, "OK", h, getAssets().open("ava.png"));
-        if (p.matches("c/\\w+\\.jpg")) return new WebResourceResponse("image/jpeg", null, 200, "OK", h, new FileInputStream(Net.media(Main.this, p)));
+        if (p.matches("c/\\w+\\.jpg")) try { return new WebResourceResponse("image/jpeg", null, 200, "OK", h, getAssets().open(p)); } catch (IOException e) { return new WebResourceResponse("image/jpeg", null, 200, "OK", h, new FileInputStream(Net.media(Main.this, p))); }
         if (p.matches("v/\\d+\\.mp4")) return video(Net.media(Main.this, p), r.getRequestHeaders(), h);
-      } catch (IOException e) { }
+      } catch (Exception e) { android.util.Log.w("edits", p, e); }
       return new WebResourceResponse("text/plain", "utf-8", 404, "Not Found", h, new ByteArrayInputStream(new byte[0]));
     }
     @Override public boolean onRenderProcessGone(WebView v, RenderProcessGoneDetail d) { recreate(); return true; }
@@ -56,7 +56,7 @@ public class Main extends Activity {
     @JavascriptInterface public void share(String t) { startActivity(Intent.createChooser(new Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, t), null)); }
     @JavascriptInterface public void copy(String t) { ((ClipboardManager) getSystemService(CLIPBOARD_SERVICE)).setPrimaryClip(ClipData.newPlainText("text", t)); }
     @JavascriptInterface public void tick() { runOnUiThread(new Runnable() { public void run() { w.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS); } }); }
-    @JavascriptInterface public String ver() { return "2.0"; }
+    @JavascriptInterface public String ver() { return "2.1"; }
     @JavascriptInterface public int cache() { return (int) (Net.size(Main.this) >> 20); }
     @JavascriptInterface public void clear() { File[] a = Net.dir(Main.this).listFiles(); if (a != null) for (File f : a) f.delete(); }
     @JavascriptInterface public boolean notif() { return sp().getBoolean("n", false) && (Build.VERSION.SDK_INT < 33 || checkSelfPermission("android.permission.POST_NOTIFICATIONS") == PackageManager.PERMISSION_GRANTED); }

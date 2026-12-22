@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!--ui:20-->
+<!--ui:21-->
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <title>claude.edits2</title>
@@ -120,7 +120,7 @@ const hm=d=>d.toLocaleTimeString('ru-RU',{timeZone:'Europe/Kiev',hour:'2-digit',
 
 async function load(man){
   try{const[a,b]=await Promise.all([fetch(DATA+'stats.json?'+Date.now()).then(r=>r.json()),fetch(BASE+'app.json?'+Date.now()).then(r=>r.json()).catch(()=>null)]);S=a;if(b)X=b;mem.s('S',S);mem.s('X',X);prep();render(true);man&&toast('Обновлено')}
-  catch(e){if(!S){S=mem.g('S',null);X=mem.g('X',X);if(S){prep();render(true)}else $('#'+tab_()).innerHTML='<div class="em">Нет интернета.<br>Открой приложение ещё раз, когда появится сеть.</div>'}man&&toast('Нет интернета')}
+  catch(e){if(!S){S=mem.g('S',null);X=mem.g('X',X);if(S){prep();render(true)}else $('#'+tab_()).innerHTML='<div class="em">Не удалось загрузить данные.<br><br><button class="btn p" data-rel>Повторить</button><br><br><span class="sm">'+esc(e&&e.message)+'</span></div>'}man&&toast('Не удалось обновить')}
 }
 function prep(){V=S.videos.map(v=>{const id=(v.url.match(/video\/(\d+)/)||[])[1],m=X.media[id]||{};return{...v,id,v:m.v,cat:m.cat||'film',file:m.file,at:new Date(v.created+(/[Z+]/.test(v.created||'')?'':'Z')),er:v.views?v.likes/v.views*100:0,vh:X.vh[id]||[]}}).sort((a,b)=>b.at-a.at)}
 const by=id=>V.find(v=>v.id==id);
