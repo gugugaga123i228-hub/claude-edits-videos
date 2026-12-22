@@ -10,7 +10,7 @@
 #  - small camera shake + bass punch on accent beats
 #  - face-tracked crop (cx per source time from a scan), cinematic grade + bloom
 # usage: python3 edit31.py cfg.json out.mp4 [preview]
-import sys, json, math, subprocess, numpy as np, cv2
+import os, sys, json, math, subprocess, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 CFG = json.load(open(sys.argv[1])); OUT = sys.argv[2]; PREVIEW = len(sys.argv) > 3
 W, H = CFG.get('size', [1080, 1920]); FPS = CFG.get('fps', 30); DUR = CFG['dur']; N = int(round(DUR*FPS))
@@ -127,9 +127,17 @@ def cut_at(t):
         if t < c[1]: return i
     return len(CUTS)-1
 
+_LC = [None]
+def last_card():
+    # end card colour follows the last shot (user rule, Dec 22)
+    if _LC[0] is None:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import endcard
+        _LC[0] = endcard.card(grade(clip_frame(len(CUTS)-1, FIN - 2.0/FPS)), W, H)
+    return _LC[0]
+
 def card(t):
     g = np.zeros((H, W, 3), np.uint8); k = np.linspace(0, 1, H)[:, None, None]
-    g[:] = (np.array([18, 8, 24])*(1-k) + np.array([90, 30, 120])*k).astype(np.uint8)
+    g[:] = last_card()[:, :, ::-1]
     im = Image.fromarray(g); d = ImageDraw.Draw(im); a = min(1, (t-FIN)/0.25)
     for s, y, f in (('ИИ-ЭДИТЫ', H//2-120, ImageFont.truetype(FB, 150)), ('@claude.edits2', H//2+70, ImageFont.truetype(FM, 70))):
         w = d.textlength(s, font=f); d.text(((W-w)/2, y), s, font=f, fill=(int(255*a),)*3)
@@ -148,7 +156,7 @@ def render(n):
         sig = 0.1 + 28*e; base = cv2.GaussianBlur(base, (0, 0), sig)
         base = np.clip(grade(base).astype(np.float32)*VIG, 0, 255).astype(np.uint8)
         g = np.zeros((H, W, 3), np.uint8); k = np.linspace(0, 1, H)[:, None, None]
-        g[:] = (np.array([18, 8, 24])*(1-k) + np.array([90, 30, 120])*k).astype(np.uint8)
+        g[:] = last_card()
         bg = cv2.addWeighted(base, 1-e, g, e, 0)
         ta = min(1.0, max(0.0, (t - (FIN - TRX*0.5) - TRX*0.45)/(TRX*0.7))); ta = ta*ta*(3-2*ta)
         im = Image.fromarray(bg[:, :, ::-1].copy()); lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)

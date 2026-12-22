@@ -16,7 +16,8 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
-- 2026-12-22 (TUE) 15:00 Kyiv: superman_homelander_v2 (postId 79665958-f7f4-474c-bab2-7ed4fe152692), already SCHEDULED, do NOT make a new video for this slot
+- 2026-12-23 (WED) 15:00 Kyiv: connor_v3 (Detroit: Become Human), approved by the user, do NOT make a new video for this slot
+- 2026-12-22 (TUE) 15:00 Kyiv: superman_homelander_v3 (postId 79665958-f7f4-474c-bab2-7ed4fe152692), already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-20 (SUN) 15:00 Kyiv: mowzie_v1 (Mowzie's Mobs Add-On trailer YT Q1VMzRYIgmM, sharp 0.61, square, STYLE v6, cuts on kick onsets of u114, postId 7353acdd-ac53-45bd-8baa-ec26ae538b64) — SCHEDULED, do NOT make a new video for this slot
 - 2026-12-19 (SAT) 15:00 Kyiv: aether_v1 (The Aether mod / Aether Legends trailer YT eklgbBiY7U4, vertical 1080x1920 cropped cy 0.38 to hide HUD, sharp 2.43, STYLE v6, cuts on kick onsets of u113, postId c4300b48-0cf3-4836-8f1d-2f29f3a07376) — SCHEDULED, do NOT make a new video for this slot
 - 2026-12-18 (FRI) 15:00 Kyiv: tyler_v2 (postId 24067f32-83f6-4f29-8da7-30191f6081c9) + spidey_v5 (trainer-meme trend; postId d828d04e-0a25-4ab2-ac79-b4c138a19a52), same time — already SCHEDULED, do NOT make a new video for this slot
@@ -145,4 +146,4 @@ Live-action footage, faces untouched, name labels tracked above the head (Superm
 
 ## PUSH EDIT (connor_v1, 2026-12-22), Detroit: Become Human
 Copies the user's reference r8 (116.5 BPM, long shots to the 5.15 drop, then a cut every 0.515 s). scripts/push_edit: plan.py (shots), ext.py (cuts with 0.13 s handles, speed ramps), comp.py (transitions centred on the beat: push with both clips on screen, zoom through, spin, strip from the top, window that grows into the drop). Song looped by 4 beats and faded for a soft end. Sources: YouTube nYmRzhWRPmg, tPelXdxKXho, kVHg2g2om6o, 5NnJcEp3bZ0. NOT approved for publishing yet.
-- END CARD (user, Dec 22): always use the old watermark card "ИИ-ЭДИТЫ / @claude.edits2" on the plum gradient, faded in softly over the blurred last shot (see scripts/push_edit/comp.py). No custom question cards unless asked. connor_v2 = 2 coin shots + this card.
+- END CARD (user, Dec 22): always use the old watermark card "ИИ-ЭДИТЫ / @claude.edits2" on a dark gradient whose COLOUR FOLLOWS THE LAST SHOT (scripts/endcard.py: end_color/card/mask/put; edit35.py uses it automatically), faded in softly over the blurred last shot (see scripts/push_edit/comp.py). No custom question cards unless asked. connor_v2 = 2 coin shots + this card.

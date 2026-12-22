@@ -7,10 +7,8 @@ def font(z,w):
     f=ImageFont.truetype(F,z);f.set_variation_by_axes([w]);return f
 def txt(im,xy,s,z,col,w=800): p=Image.fromarray(im[:,:,::-1]);ImageDraw.Draw(p).text(xy,s,font=font(z,w),fill=col,anchor='mm');return np.array(p)[:,:,::-1].copy()
 FB = '/usr/share/fonts/opentype/inter/Inter-Black.otf'; FM = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
-H=W;_k=np.linspace(0,1,H)[:,None,None];CARD=np.zeros((H,W,3),np.uint8);CARD[:]=(np.array([18,8,24])*(1-_k)+np.array([90,30,120])*_k).astype(np.uint8)
-_m=Image.new('L',(W,H));_d=ImageDraw.Draw(_m)
-for _s,_y,_f in(('ИИ-ЭДИТЫ',H//2-120,ImageFont.truetype(FB,150)),('@claude.edits2',H//2+70,ImageFont.truetype(FM,70))):_d.text(((W-_d.textlength(_s,font=_f))/2,_y),_s,font=_f,fill=255)
-MASK=np.repeat(np.array(_m)[...,None],3,2);WHITE=np.full((H,W,3),255,np.uint8)
+sys.path.insert(0,'/home/claude/claude-edits-videos/scripts');import endcard as EC
+MASK=EC.mask()
 CNT={x[0]:len(glob.glob(f'fr/{x[0]}_*.jpg')) for x in S};C={}
 g=np.arange(256)/255.
 con=lambda x,k:x+k*x*(1-x)*(2*x-1)
@@ -31,6 +29,7 @@ def clip(n,t):
     im=cv2.addWeighted(im,1.4,cv2.GaussianBlur(im,(0,0),1.5),-.4,0)
     if len(C)>8:C.clear()
     C[n,i]=im;return im
+CARD=EC.card(clip(S[-1][0],11.6))
 def warp(im,s,r,x,y):
     m=cv2.getRotationMatrix2D((W/2,W/2),r,s);m[0,2]+=x*W;m[1,2]+=y*W;return cv2.warpAffine(im,m,(W,W),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT_101)
 HIT={5.15:.030,8.73:.022,9.25:.022,10.79:.016}
@@ -80,11 +79,7 @@ def frame(n):
         if d>0:out[:,d:,2]=out[:,:-d,2].copy();out[:,:-d,0]=out[:,d:,0].copy()
     out=cv2.multiply(out,VG,scale=1/255.)
     if t<.12:out=cv2.convertScaleAbs(out,alpha=.35+.65*t/.12)
-    if t>11.6:
-        u=min(1,(t-11.6)/1.25);e=u*u*(3-2*u);out=cv2.addWeighted(cv2.GaussianBlur(out,(0,0),.1+13*e),1-e,CARD,e,0)
-        ta=min(1,max(0,(t-12.05)/.7));ta=ta*ta*(3-2*ta)
-        if ta>0:out=np.where(MASK>0,cv2.addWeighted(out,1-ta,WHITE,ta,0)*(MASK/255.)+out*(1-MASK/255.),out).astype(np.uint8)
-        f=min(1,max(0,(DUR-.05-t)/.5));out=cv2.convertScaleAbs(out,alpha=f)
+    if t>11.6: out=EC.put(out,CARD,MASK,t,11.6,DUR)
     return out
 if __name__=='__main__':
     if sys.argv[1]=='t':
