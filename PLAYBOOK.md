@@ -158,3 +158,6 @@ Style "live moment -> drop" (4 refs from the user): real clip with voice + word-
 
 ## WINDOWS APP
 ClaudeEdits.exe in the repo root (win_src: Go, one file, WebView2 window; build: `bash win_src/build.sh`). It shows the same app/index.html as the phone: the wide layout is the `.pc` part (window 820 px and wider). Nothing extra to do in daily runs: it reads stats.json and app/ from this repo, and takes a newer interface when the number in <!--ui:N--> goes up. After any change of app/index.html check both sizes (400 and 1280 wide). Keep the line `<script>` + newline + `const RAW` as it is: the exe inserts its bridge there.
+
+## STEVE EDIT (2026-12-23, videos/steve_v1.mp4 — NOT approved yet, do not publish without the user)
+Reference: @lpl.whr0 (1.3M): frozen Steve + tilted bars -> half-transparent flash on the drop -> one official-trailer shot about every 0.5 s, hard cuts, slight camera sway, rich dark colour. Ours: scripts/steve_edit, official Mojang trailers (YouTube, 1080p30 by vidIQ import), song "Там ревели горы (Madness remix)" YT 3dScFfXctmo, 160 BPM, drop at 109.315. TikTok links import too with vidiq_video_upload (free): use it to study viral references.
