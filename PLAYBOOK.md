@@ -16,6 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2026-12-25 (FRI) 15:00 Kyiv: steve_v2 (Steve, Minecraft; postId bdab0c38-7400-48a3-83ad-d9002e24bd15), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-24 (THU) 15:00 Kyiv: judelow_v2 (JudeLow, Minecraft trapper; postId f6a1df75-aa9a-48c8-a091-31fd57dc3981), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-23 (WED) 15:00 Kyiv: connor_v3 (Detroit: Become Human), approved by the user, do NOT make a new video for this slot
 - 2026-12-22 (TUE) 15:00 Kyiv: superman_homelander_v3 (postId 79665958-f7f4-474c-bab2-7ed4fe152692), already SCHEDULED, do NOT make a new video for this slot
@@ -159,5 +160,5 @@ Style "live moment -> drop" (4 refs from the user): real clip with voice + word-
 ## WINDOWS APP
 ClaudeEdits.exe in the repo root (win_src: Go, one file, WebView2 window; build: `bash win_src/build.sh`). It shows the same app/index.html as the phone: the wide layout is the `.pc` part (window 820 px and wider). Nothing extra to do in daily runs: it reads stats.json and app/ from this repo, and takes a newer interface when the number in <!--ui:N--> goes up. After any change of app/index.html check both sizes (400 and 1280 wide). Keep the line `<script>` + newline + `const RAW` as it is: the exe inserts its bridge there.
 
-## STEVE EDIT (2026-12-23, videos/steve_v2.mp4 — v2 = the reference sound untouched (Dj Mayan - mountains (Slowed), Russian lyrics) + its exact cut times, comp2.py; NOT approved yet, do not publish without the user)
+## STEVE EDIT (2026-12-23, videos/steve_v2.mp4 — v2 = the reference sound untouched (Dj Mayan - mountains (Slowed), Russian lyrics) + its exact cut times, comp2.py; approved, scheduled for 2026-12-25 15:00)
 Reference: @lpl.whr0 (1.3M): frozen Steve + tilted bars -> half-transparent flash on the drop -> one official-trailer shot about every 0.5 s, hard cuts, slight camera sway, rich dark colour. Ours: scripts/steve_edit, official Mojang trailers (YouTube, 1080p30 by vidIQ import), song "Там ревели горы (Madness remix)" YT 3dScFfXctmo, 160 BPM, drop at 109.315. TikTok links import too with vidiq_video_upload (free): use it to study viral references.
