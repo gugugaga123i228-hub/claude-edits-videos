@@ -1,7 +1,7 @@
 import cv2,numpy as np,subprocess,sys; sys.path.insert(0,'/home/claude/claude-edits-videos/scripts'); import endcard
 from PIL import Image,ImageDraw,ImageFont
 from shots import *
-F=60; W=1080; TE=D+22.7*P; CARD0=TE+.25; DUR=TE+2.7
+F=60; W=1080; TE=D+17*P; CARD0=TE+.55; DUR=12.7
 def clip(t0,L):
     c=cv2.VideoCapture('s/tr.mp4'); f0=int(round(t0*24)); c.set(1,f0); o=[]
     for _ in range(int(L*24)+3):
@@ -27,7 +27,7 @@ def shot(k,t):
     e=x*x*(3-2*x); cx=q[3][0]+(q[3][1]-q[3][0])*e; z=q[4][0]+(q[4][1]-q[4][0])*x; sy=0; cy=.5
     if n=='i1': z+=.05*np.exp(-max(0,u)/.09)+.05*(np.exp(-(u-.36)/.09) if u>.36 else 0)
     if t>=D:
-        b=(t-D)/P; v=(b-int(b))*P; g=np.exp(-v/.05); hit=int(b)%4==2 and n!='z'; z+=(.045 if hit else .015)*g; sy=(9 if hit else 3)*g
+        b=(t-D)/P; v=(b-int(b))*P; g=np.exp(-v/.05); hit=int(b)%2==1 and n!='z'; z+=(.045 if hit else .015)*g; sy=(9 if hit else 3)*g
     if TR[n] in 'kf': z+=(.15 if k>=len(I) else .06)*np.exp(-max(0,u)/.055)
     if n=='i2':   # the wide logo: keep the whole width, blurred copy behind
         s=W/W0*1.0; w=cv2.resize(f,(W,int(H0*s)),interpolation=cv2.INTER_AREA); bg=cv2.GaussianBlur(cv2.resize(cv2.resize(f[:,420:1500],(135,135)),(W,W)),(0,0),18)
@@ -55,10 +55,10 @@ def frame(t):
         for z in(1.03,1.06): r+=cv2.warpAffine(o,cv2.getRotationMatrix2D((W/2,W/2),0,z),(W,W))
         o=(r//3).astype(np.uint8)
     fl=0
-    if t<.35: o=cv2.convertScaleAbs(o,alpha=min(1,t/.3+.12))
+    pass
     if TR[n]=='w': fl=.9*np.exp(-u/.16)
-    if t>=D: fl=.95*np.exp(-(t-D)/.09); 
-    for b in(6,14): 
+    if t>=D: fl=.75*np.exp(-(t-D)/.07); 
+    for b in(8,): 
         v=t-(D+b*P); fl=max(fl,.42*np.exp(-v/.06) if v>=0 else 0)
     if fl>.01: o=cv2.addWeighted(o,1-fl,np.full_like(o,255),fl,0)
     if t>CARD0:
