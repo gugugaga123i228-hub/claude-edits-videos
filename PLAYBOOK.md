@@ -172,3 +172,9 @@ Theme and "a Russian song" chosen by the user from options. Source: the animated
 - v3 = videos/mineshield_soda.mp4 (NOT approved yet). The user said of v2 "ты просто поставил новую музыку": when the song changes, REBUILD the edit around the song's mood (new shots, new transitions, new concept), never just re-time the old cut. Soda concept for Allj - Рваные джинсы: characters cut out of the white-background cards of the fan opening by lazyAn_animation (YT PlxVzQCH4WA, 70-89 s) as stickers on bright flavours with bubbles, soda-wave wipes on every beat (soda.py). Credit the animator in the caption.
 
 - 2026-12-26: NO video made (no free sound: u113, u114 used; only r095 left, reserved for sea; no sea sources found since 12-21). Need NEW sounds from the user. Stats updated (453 followers).
+
+## MINESHIELD 4 — REJECTED (27 Dec)
+All three versions were rejected by the user. Do not publish, do not redo.
+
+## DOLL («Эта фарфоровая кукла влюбилась», 27 Dec) — videos/doll_v1.mp4, NOT approved yet
+User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots. Do NOT publish until the user says yes.
