@@ -16,6 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2026-12-27 (SUN) 15:00 Kyiv: doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-25 (FRI) 15:00 Kyiv: steve_v2 (Steve, Minecraft; postId bdab0c38-7400-48a3-83ad-d9002e24bd15), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-24 (THU) 15:00 Kyiv: judelow_v2 (JudeLow, Minecraft trapper; postId f6a1df75-aa9a-48c8-a091-31fd57dc3981), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-23 (WED) 15:00 Kyiv: connor_v3 (Detroit: Become Human), approved by the user, do NOT make a new video for this slot
@@ -176,5 +177,6 @@ Theme and "a Russian song" chosen by the user from options. Source: the animated
 ## MINESHIELD 4 — REJECTED (27 Dec)
 All three versions were rejected by the user. Do not publish, do not redo.
 
-## DOLL («Эта фарфоровая кукла влюбилась», 27 Dec) — videos/doll_v1.mp4, NOT approved yet
-User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots. Do NOT publish until the user says yes.
+## DOLL («Эта фарфоровая кукла влюбилась», 27 Dec) — videos/doll_v1.mp4, APPROVED, 27 Dec 15:00
+User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots.
+Next themes named by the user (27 Dec): «куркупа» (probably Kurapika, Hunter x Hunter; ask) or «найс» (probably Nice, To Be Hero X). Needs the user's sound.
