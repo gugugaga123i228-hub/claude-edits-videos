@@ -195,3 +195,9 @@ User's own sound, 23.64 s, untouched (132 BPM, grid 0.176+0.4545n s, bass drop a
 ## NEW YEAR POSE EDIT (27 Dec), NOT approved for publishing
 A viewer (a child by a Christmas tree) asked «Зробіть новорічний едіт пліс» with a pose template: he changes the pose every bar (2.857 s, sound «PIXEL PAISAGEM (Super Slowed)»). Each pose gets its own drawn New Year scene: countdown, gifts, 2027, binoculars with a sleigh, garland, orbiting baubles, ice magic, juggling, «З Новим роком!». Tools: RVM matting (rvm.onnx, GitHub release), mediapipe pose in a Python 3.12 venv, cairo art, scripts/newyear_edit/.
 PRIVACY: the person is a child. The video is NOT in this public repo and must not be added; do not publish without the user's yes AND the consent of the child's parents. Do not change his clothes, face or body.
+
+## NEW YEAR POSE EDIT v2 (27 Dec), NOT approved. v1 (drawn scenes) was REJECTED by the user
+Style the user asked for: cut-out person with a white outline over anime openings (Bocchi the Rock, Girls Band Cry), new background on every strong beat. Same privacy rule: child, footage never goes into this repo.
+
+## DEADPOOL (27 Dec): videos/deadpool_v1.mp4, NOT approved
+Reference style: slow 8.4 s intro, white flash, then a cut every 0.3375 s with a 0.17 s white flash on each, square on black 9:16, meme caption on top. Sound = the reference's own. The reference's intro (drinking bleach, jumping off a roof) is NOT used and must not be. scripts/deadpool_edit/.
