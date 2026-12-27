@@ -16,6 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-27 (SUN) 15:00 Kyiv: doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-25 (FRI) 15:00 Kyiv: steve_v2 (Steve, Minecraft; postId bdab0c38-7400-48a3-83ad-d9002e24bd15), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-24 (THU) 15:00 Kyiv: judelow_v2 (JudeLow, Minecraft trapper; postId f6a1df75-aa9a-48c8-a091-31fd57dc3981), approved by the user, already SCHEDULED, do NOT make a new video for this slot
@@ -181,7 +182,7 @@ All three versions were rejected by the user. Do not publish, do not redo.
 User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots.
 Next themes named by the user (27 Dec): «Куркупа» = Roblox TikToker @kurkupa.daun (YouTube @kurkupa3034, channel UCC8po-cqF5HLqMGLi-WulMA; take 1080p Shorts there, TikTok import is only 576x1024) or «Найс» = Russian animator (YouTube UC8oyGrNFM1tHLux1gyDw9zg, 1080p, sharp 1.78). Demand: a 6.2K-follower account got 79.5K views with a #куркупа edit on 1 Dec. Recommended Куркупа first. Only friendly edits, real footage, do not alter his face. Waiting for the user's sound.
 
-## KURKUPA v3 (27 Dec) — videos/kurkupa_v3.mp4, NOT approved yet (proposed slot 28 Dec 15:00)
+## KURKUPA v3 (27 Dec) — videos/kurkupa_v3.mp4, APPROVED, 28 Dec 15:00
 The user asked for the reference's own intro and song. Intro = Kurkupa's comment clip in 1080p (YT Z3Ls4Ze9JOc from 0.106 s), song = WOKAWÓNA «Он гениален» at original speed (YT kANWZpWwi-Y, song time = edit time + 15.2466), fades in under the voice at 14.0 s, drop + white flash at 16.755 s, 16 clips of 0.6675 s (the reference's pace) and a last one with our end card, 29.2 s. comp3.py.
 
 ## KURKUPA v2 (27 Dec) — videos/kurkupa_v2.mp4, replaced by v3
