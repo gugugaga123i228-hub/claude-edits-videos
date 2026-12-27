@@ -190,3 +190,4 @@ Made after the user's reference (TikTok fan edit by tamerlan2032). REFERENCE STY
 
 ## KURKUPA v1 — videos/kurkupa_v1.mp4, replaced by v2 (the user answered it with a reference)
 User's own sound, 23.64 s, untouched (132 BPM, grid 0.176+0.4545n s, bass drop at beat 16 = 7.45 s). Intro = cold grey, slow dissolves; drop = full colour, 1-2 beat cuts, velocity, punch zooms, shake. Sources: 5 Shorts from YouTube @kurkupa3034 (1080x1920, 60 fps, sharp 0.95-1.75). scripts/kurkupa_edit/comp.py (frames kept as JPEG in memory, else out of memory). Real person: his own footage only, face unchanged, friendly tone. Do NOT publish until the user says yes. Next after it: «Найс».
+- 2026-12-27: NO new video (slot taken by doll_v1, scheduled 13:00Z, confirmed in vidIQ). Stats NOT refreshed: vidIQ credits are 0 (daily claim already used), stats.json left as is.
