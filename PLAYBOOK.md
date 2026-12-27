@@ -179,4 +179,4 @@ All three versions were rejected by the user. Do not publish, do not redo.
 
 ## DOLL («Эта фарфоровая кукла влюбилась», 27 Dec) — videos/doll_v1.mp4, APPROVED, 27 Dec 15:00
 User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots.
-Next themes named by the user (27 Dec): «куркупа» (probably Kurapika, Hunter x Hunter; ask) or «найс» (probably Nice, To Be Hero X). Needs the user's sound.
+Next themes named by the user (27 Dec): «Куркупа» = Roblox TikToker @kurkupa.daun (YouTube @kurkupa3034, channel UCC8po-cqF5HLqMGLi-WulMA; take 1080p Shorts there, TikTok import is only 576x1024) or «Найс» = Russian animator (YouTube UC8oyGrNFM1tHLux1gyDw9zg, 1080p, sharp 1.78). Demand: a 6.2K-follower account got 79.5K views with a #куркупа edit on 1 Dec. Recommended Куркупа first. Only friendly edits, real footage, do not alter his face. Waiting for the user's sound.
