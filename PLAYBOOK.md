@@ -181,7 +181,10 @@ All three versions were rejected by the user. Do not publish, do not redo.
 User's own sound, untouched (only louder). Beat grid 0.13+0.429n s, 28 beats, 22 shots, cuts on the beat, scripts/doll_edit/comp.py. Sources: official openings, PV2, song x anime movie. Characters are school students: wholesome shots only (faces, sewing, hugs), no swimsuit/underwear/body shots.
 Next themes named by the user (27 Dec): «Куркупа» = Roblox TikToker @kurkupa.daun (YouTube @kurkupa3034, channel UCC8po-cqF5HLqMGLi-WulMA; take 1080p Shorts there, TikTok import is only 576x1024) or «Найс» = Russian animator (YouTube UC8oyGrNFM1tHLux1gyDw9zg, 1080p, sharp 1.78). Demand: a 6.2K-follower account got 79.5K views with a #куркупа edit on 1 Dec. Recommended Куркупа first. Only friendly edits, real footage, do not alter his face. Waiting for the user's sound.
 
-## KURKUPA v2 (27 Dec) — videos/kurkupa_v2.mp4, NOT approved yet (proposed slot 28 Dec 15:00)
+## KURKUPA v3 (27 Dec) — videos/kurkupa_v3.mp4, NOT approved yet (proposed slot 28 Dec 15:00)
+The user asked for the reference's own intro and song. Intro = Kurkupa's comment clip in 1080p (YT Z3Ls4Ze9JOc from 0.106 s), song = WOKAWÓNA «Он гениален» at original speed (YT kANWZpWwi-Y, song time = edit time + 15.2466), fades in under the voice at 14.0 s, drop + white flash at 16.755 s, 16 clips of 0.6675 s (the reference's pace) and a last one with our end card, 29.2 s. comp3.py.
+
+## KURKUPA v2 (27 Dec) — videos/kurkupa_v2.mp4, replaced by v3
 Made after the user's reference (TikTok fan edit by tamerlan2032). REFERENCE STYLE «ролик → дроп»: 1) the creator's own clip full screen 9:16 with his voice, no music, ending on a joke; 2) on the punchline a full white flash that fades linearly over 1.2 s; 3) a 1:1 square in the middle of a black 9:16 frame (y 418-1498 of 1920), hard cuts at one steady pace (0.667 s = every 2nd beat there), no transitions, no shake, natural colour; ends without an outro. Ours: 1080x1920, intro 7.10 s (robux sketch, YT bdLaYrLFMUk 0-7.1), then the user's sound from its bass drop (7.448 s) to the end, 17 clips, cut every 2 beats (0.909 s). comp2.py. The reference squeezes 9:16 clips into the square (distorts the body); we crop instead.
 
 ## KURKUPA v1 — videos/kurkupa_v1.mp4, replaced by v2 (the user answered it with a reference)
