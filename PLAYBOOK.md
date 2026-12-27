@@ -199,5 +199,5 @@ PRIVACY: the person is a child. The video is NOT in this public repo and must no
 ## NEW YEAR POSE EDIT v2 (27 Dec), NOT approved. v1 (drawn scenes) was REJECTED by the user
 Style the user asked for: cut-out person with a white outline over anime openings (Bocchi the Rock, Girls Band Cry), new background on every strong beat. Same privacy rule: child, footage never goes into this repo.
 
-## DEADPOOL (27 Dec): videos/deadpool_v2.mp4 (no caption, new intro), NOT approved, proposed slot 29 Dec 15:00
+## DEADPOOL (27 Dec): videos/deadpool_v3.mp4 (no caption, new intro), NOT approved, proposed slot 29 Dec 15:00
 Reference style: slow 8.4 s intro, white flash, then a cut every 0.3375 s with a 0.17 s white flash on each, square on black 9:16, no caption (the user had it removed). Sound = the reference's own. The reference's intro (drinking bleach, jumping off a roof) is NOT used and must not be. scripts/deadpool_edit/.
