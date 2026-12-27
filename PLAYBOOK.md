@@ -17,7 +17,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 
 ## Pre-made queue
 - 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
-- 2026-12-27 (SUN) 15:00 Kyiv: doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
+- 2026-12-27 (SUN) 15:00 Kyiv: NOT PUBLISHED (failed at 15:00 and 18:29: limitReached, TikTok's daily limit for all creators publishing through vidIQ; Windsor lacks the publishing scope: reconnect at onboard.windsor.ai/app/tiktok_organic_v2). User may post it by hand; check the profile before any retry, never post twice. doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-25 (FRI) 15:00 Kyiv: steve_v2 (Steve, Minecraft; postId bdab0c38-7400-48a3-83ad-d9002e24bd15), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-24 (THU) 15:00 Kyiv: judelow_v2 (JudeLow, Minecraft trapper; postId f6a1df75-aa9a-48c8-a091-31fd57dc3981), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-23 (WED) 15:00 Kyiv: connor_v3 (Detroit: Become Human), approved by the user, do NOT make a new video for this slot
