@@ -16,7 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
-- 2027-01-03 (SUN) 15:00 Kyiv: donk_v4 (donk, CS2; postId 3d03fb37-80b0-4ae2-aa42-cdd058d008b6, allowDeferral on, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
+- 2027-01-03 (SUN) 15:00 Kyiv: donk_v4 (donk, CS2; scheduled through PICSART, postId 6b37bb869d0415fc2e3fdc15; the vidIQ one 3d03fb37 is cancelled to a draft, never publish it; do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2027-01-02 (SAT) 15:00 Kyiv: kurkupa_v3 (Куркупа; scheduled through PICSART, postId 6b37b991ab4f96fad790f3a5; the vidIQ one 362bb574 is cancelled to a draft, never publish it; do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2027-01-01 (FRI) 15:00 Kyiv: vasya_v2 (Вася, Судная ночь; postId 033cb31d-b85e-46cc-a969-81cde10b22b7, allowDeferral on: may go out later if the vidIQ limit is reached, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
@@ -230,3 +230,5 @@ vasya_v2 (allowDeferral on) was NOT published: vidIQ status completed + delivere
 User connected @claude.edits2 to Picsart (accountId 6b37b8ddc4a94fc3491584c5) and told Claude to do the posting itself. Route for a video he approved: picsart_drive_upload (raw GitHub URL) -> picsart_social_publish (scheduledFor, PUBLIC_TO_EVERYONE, comments on, videoMadeWithAi true) -> picsart_social_post_status(accountId, submittedAt, contentHash, postId). Never keep the same video scheduled in vidIQ too.
 - vasya_v2: sent 2027-01-01 16:34, postId 6b37b982b2d4ebc33be6ad48, submittedAt 2027-01-01T14:34:40.940Z, contentHash 5b970edfe56605daa704648b48b09386
 - kurkupa_v3: 2027-01-02 15:00, postId 6b37b991ab4f96fad790f3a5, submittedAt 2027-01-01T14:34:56.452Z, contentHash 16292b44acd4e9257c9966f2a477b440
+- donk_v4: 2027-01-03 15:00, postId 6b37bb869d0415fc2e3fdc15, submittedAt 2027-01-01T14:43:16.918Z, contentHash b5dab9231bc3ad868e9d6a1b8e7009c8
+- vasya_v2 is PUBLIC since 16:39 Kyiv: https://www.tiktok.com/@claude.edits2/video/7725848951374613780 (upload took ~5 min; status stays "uploading" meanwhile, do not resend)
