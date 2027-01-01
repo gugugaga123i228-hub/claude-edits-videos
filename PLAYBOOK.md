@@ -16,6 +16,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2027-01-01 (FRI) 15:00 Kyiv: vasya_v2 (Вася, Судная ночь; postId 033cb31d-b85e-46cc-a969-81cde10b22b7, allowDeferral on: may go out later if the vidIQ limit is reached, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-27 (SUN) 15:00 Kyiv: NOT PUBLISHED (failed at 15:00 and 18:29: limitReached, TikTok's daily limit for all creators publishing through vidIQ; Windsor lacks the publishing scope: reconnect at onboard.windsor.ai/app/tiktok_organic_v2). User may post it by hand; check the profile before any retry, never post twice. doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-25 (FRI) 15:00 Kyiv: steve_v2 (Steve, Minecraft; postId bdab0c38-7400-48a3-83ad-d9002e24bd15), approved by the user, already SCHEDULED, do NOT make a new video for this slot
@@ -202,6 +203,6 @@ Style the user asked for: cut-out person with a white outline over anime opening
 ## DEADPOOL (27 Dec): v4 (no caption, solo leap before the drop), for the user personally, do NOT publish or queue unless he asks
 Reference style: slow 8.4 s intro, white flash, then a cut every 0.3375 s with a 0.17 s white flash on each, square on black 9:16, no caption (the user had it removed). Sound = the reference's own. The reference's intro (drinking bleach, jumping off a roof) is NOT used and must not be. scripts/deadpool_edit/.
 
-## vasya_v2 (2027-01-01; v2 adds the van scene with the four and the Tikhiy scene, asked by the user) — NOT approved yet, do not publish without the user's yes
+## vasya_v2 (2027-01-01; v2 adds the van scene with the four and the Tikhiy scene, asked by the user) — approved 2027-01-01
 Вася из «Судной ночи» (TikTok series by @unknownchik07; episodes s2 e3-e9 imported by TikTok link, 576p, upscaled). Sound: user's own, «lágrimas caíram» Loute.66 (edit version), beat 0.3937 s, drop 12.72 s. Colour tragedy -> black pause underground -> hand on the drop -> black and white with only red left. Crop above the captions (y centre ~385 of 1024). Code: scripts/vasya_edit.
 Posts of 27 and 28 Dec (doll_v1, kurkupa_v3) FAILED in vidIQ with limitReached; scheduled runs of 29-31 Dec made no video (31 Dec: usage limit).
