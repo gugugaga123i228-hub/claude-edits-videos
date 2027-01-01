@@ -206,3 +206,8 @@ Reference style: slow 8.4 s intro, white flash, then a cut every 0.3375 s with a
 ## vasya_v2 (2027-01-01; v2 adds the van scene with the four and the Tikhiy scene, asked by the user) — approved 2027-01-01
 Вася из «Судной ночи» (TikTok series by @unknownchik07; episodes s2 e3-e9 imported by TikTok link, 576p, upscaled). Sound: user's own, «lágrimas caíram» Loute.66 (edit version), beat 0.3937 s, drop 12.72 s. Colour tragedy -> black pause underground -> hand on the drop -> black and white with only red left. Crop above the captions (y centre ~385 of 1024). Code: scripts/vasya_edit.
 Posts of 27 and 28 Dec (doll_v1, kurkupa_v3) FAILED in vidIQ with limitReached; scheduled runs of 29-31 Dec made no video (31 Dec: usage limit).
+
+doll_v1: the user published it himself (said so 2027-01-01). NEVER post it again.
+
+## donk_v1 (2027-01-01) — NOT approved yet, do not publish without the user's yes
+donk (CS2, Team Spirit). User's own sound (phonk, not recognised), 16.1 s, beat 0.446 s, quiet 7.25-9.0, drop 9.05. Intro calm donk -> quiet with the trophy -> after the drop frag / reaction on every beat. Sources: YT 6htsyf1YPLI (1080p, best: faces + frags), s9Rfvy7Nt9w, AXwF_dnwlNM, hsd1ROTI1ik. kills.py finds frags by the red kill feed. Code: scripts/donk_edit.
