@@ -16,6 +16,8 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 ## STATS SOURCE (2026-12-11): Windsor reads are paused (the free plan covers only 1 account). Use vidiq_tiktok_my_post_analytics(platformAccountId, period last_30_days, limit 30) for per-video numbers and vidiq_tiktok_profile('claude.edits2') for followers and total likes. Each call costs 5 vidIQ credits.
 
 ## Pre-made queue
+- 2027-01-03 (SUN) 15:00 Kyiv: donk_v4 (donk, CS2; postId 3d03fb37-80b0-4ae2-aa42-cdd058d008b6, allowDeferral on, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
+- 2027-01-02 (SAT) 15:00 Kyiv: kurkupa_v3 (Куркупа; new postId 362bb574-864e-4550-8a67-d4db69ed9620, allowDeferral on, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2027-01-01 (FRI) 15:00 Kyiv: vasya_v2 (Вася, Судная ночь; postId 033cb31d-b85e-46cc-a969-81cde10b22b7, allowDeferral on: may go out later if the vidIQ limit is reached, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-27 (SUN) 15:00 Kyiv: NOT PUBLISHED (failed at 15:00 and 18:29: limitReached, TikTok's daily limit for all creators publishing through vidIQ; Windsor lacks the publishing scope: reconnect at onboard.windsor.ai/app/tiktok_organic_v2). User may post it by hand; check the profile before any retry, never post twice. doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
@@ -209,7 +211,7 @@ Posts of 27 and 28 Dec (doll_v1, kurkupa_v3) FAILED in vidIQ with limitReached; 
 
 doll_v1: the user published it himself (said so 2027-01-01). NEVER post it again.
 
-## donk_v4 (2027-01-01) — NOT approved yet, do not publish without the user's yes
+## donk_v4 (2027-01-01) — approved 2027-01-01
 donk (CS2, Team Spirit). User's own sound (phonk, not recognised), 16.1 s, beat 0.446 s, quiet 7.25-9.0, drop 9.05. Intro calm donk -> quiet with the trophy -> after the drop frag / reaction on every beat. Sources: YT 6htsyf1YPLI (1080p, best: faces + frags), s9Rfvy7Nt9w, AXwF_dnwlNM, hsd1ROTI1ik. kills.py finds frags by the red kill feed. Code: scripts/donk_edit.
 
 v2 = rebuilt after the user's reference: 9:16 with a centre square, calm long takes (1.3-3.1 s), no shakes, walk-out fire on the drop, one continuous 3-kill with face cam, fades from black. Walk-out and hands-behind-head shots come from the reference itself (576p, upscaled). v1 (flashy, a cut on every beat) is dropped. Code: scripts/donk_edit/dk2.py
