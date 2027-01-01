@@ -222,3 +222,6 @@ The user's Redmi showed "cannot play this format" for donk_v2 (H.264 High level 
 v2 was rejected («дерьмо, делай как в референсе»). v3: the reference uses the SAME song, slowed: ref time = 1.93 + 1.02 * time in the user's mp3, so all its cuts were mapped onto the mp3 (2.41, 4.47, fire 5.50, 6.88, 8.28, drop/first kill 9.05, 10.39, 11.73, 12.33, 12.84, 13.50). Walk-out original in 1080x1920: YT oaL2Tw2OMK8. Code: scripts/donk_edit/dk3.py. Lesson: with a reference, first check by beat grid and onset correlation whether it is the same song.
 
 v3: user said «Не очень»: wrong frags, the DONK card and the ending; wanted «референс, но мощнее». v4: the whole Anubis ace vs Falcons (YT QwINFbkyn6w, kills at 3.13, 15.39, 19.37, 21.47, 31.10) on beats 9.05, 9.94, 10.39, 11.28, 11.73 with zoom, flash, shake; eyes close-up in the quiet part; ending is the slow walk down the stairs. Code: scripts/donk_edit/dk4.py
+
+## vidIQ delivery problem (2027-01-01)
+vasya_v2 (allowDeferral on) was NOT published: vidIQ status completed + deliveredAsDraft = it landed in the user's TikTok inbox/drafts without a caption, and he has to finish it in the app. After every slot check vidiq_social_post_status: only a postUrl means it is public. Do not tell the user it will come out by itself. Never repost a deliveredAsDraft video.
