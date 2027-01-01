@@ -209,7 +209,7 @@ Posts of 27 and 28 Dec (doll_v1, kurkupa_v3) FAILED in vidIQ with limitReached; 
 
 doll_v1: the user published it himself (said so 2027-01-01). NEVER post it again.
 
-## donk_v3 (2027-01-01) — NOT approved yet, do not publish without the user's yes
+## donk_v4 (2027-01-01) — NOT approved yet, do not publish without the user's yes
 donk (CS2, Team Spirit). User's own sound (phonk, not recognised), 16.1 s, beat 0.446 s, quiet 7.25-9.0, drop 9.05. Intro calm donk -> quiet with the trophy -> after the drop frag / reaction on every beat. Sources: YT 6htsyf1YPLI (1080p, best: faces + frags), s9Rfvy7Nt9w, AXwF_dnwlNM, hsd1ROTI1ik. kills.py finds frags by the red kill feed. Code: scripts/donk_edit.
 
 v2 = rebuilt after the user's reference: 9:16 with a centre square, calm long takes (1.3-3.1 s), no shakes, walk-out fire on the drop, one continuous 3-kill with face cam, fades from black. Walk-out and hands-behind-head shots come from the reference itself (576p, upscaled). v1 (flashy, a cut on every beat) is dropped. Code: scripts/donk_edit/dk2.py
@@ -218,3 +218,5 @@ v2 = rebuilt after the user's reference: 9:16 with a centre square, calm long ta
 The user's Redmi showed "cannot play this format" for donk_v2 (H.264 High level 4.2, 1080x1920 at 60 fps). Files sent in chat: 30 fps, Main profile, level 4.0, no B-frames, bt709 tags. The 60 fps master stays in videos/ for publishing.
 
 v2 was rejected («дерьмо, делай как в референсе»). v3: the reference uses the SAME song, slowed: ref time = 1.93 + 1.02 * time in the user's mp3, so all its cuts were mapped onto the mp3 (2.41, 4.47, fire 5.50, 6.88, 8.28, drop/first kill 9.05, 10.39, 11.73, 12.33, 12.84, 13.50). Walk-out original in 1080x1920: YT oaL2Tw2OMK8. Code: scripts/donk_edit/dk3.py. Lesson: with a reference, first check by beat grid and onset correlation whether it is the same song.
+
+v3: user said «Не очень»: wrong frags, the DONK card and the ending; wanted «референс, но мощнее». v4: the whole Anubis ace vs Falcons (YT QwINFbkyn6w, kills at 3.13, 15.39, 19.37, 21.47, 31.10) on beats 9.05, 9.94, 10.39, 11.28, 11.73 with zoom, flash, shake; eyes close-up in the quiet part; ending is the slow walk down the stairs. Code: scripts/donk_edit/dk4.py
