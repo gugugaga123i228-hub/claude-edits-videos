@@ -2,9 +2,10 @@ import sys; sys.argv=['x','']
 exec(open('/home/claude/kn/up.py').read().split("from shots")[0])
 import pickle,time
 import ed; from ed import R,raw,cv2,np
-t=time.time(); out=[]
+import ed1; OLD={r[1:]:z for r,z in zip(ed1.R,pickle.load(open('u1.pkl','rb')))}; t=time.time(); out=[]
 with torch.inference_mode():
     for i,fs in enumerate(raw()):
+        if R[i][1:] in OLD and len(OLD[R[i][1:]])>=len(fs): out.append(OLD[R[i][1:]]); continue
         z=[]; h=576/R[i][5]/2; y=int(np.clip(R[i][4],h,1024-h)); x=int(np.clip(R[i][3]*576,h,576-h)); p=None
         for f in fs:
             f=f[int(y-h):int(y+h),int(x-h):int(x+h)]

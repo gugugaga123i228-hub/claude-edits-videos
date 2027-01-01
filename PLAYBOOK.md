@@ -202,6 +202,6 @@ Style the user asked for: cut-out person with a white outline over anime opening
 ## DEADPOOL (27 Dec): v4 (no caption, solo leap before the drop), for the user personally, do NOT publish or queue unless he asks
 Reference style: slow 8.4 s intro, white flash, then a cut every 0.3375 s with a 0.17 s white flash on each, square on black 9:16, no caption (the user had it removed). Sound = the reference's own. The reference's intro (drinking bleach, jumping off a roof) is NOT used and must not be. scripts/deadpool_edit/.
 
-## vasya_v1 (2027-01-01) — NOT approved yet, do not publish without the user's yes
+## vasya_v2 (2027-01-01; v2 adds the van scene with the four and the Tikhiy scene, asked by the user) — NOT approved yet, do not publish without the user's yes
 Вася из «Судной ночи» (TikTok series by @unknownchik07; episodes s2 e3-e9 imported by TikTok link, 576p, upscaled). Sound: user's own, «lágrimas caíram» Loute.66 (edit version), beat 0.3937 s, drop 12.72 s. Colour tragedy -> black pause underground -> hand on the drop -> black and white with only red left. Crop above the captions (y centre ~385 of 1024). Code: scripts/vasya_edit.
 Posts of 27 and 28 Dec (doll_v1, kurkupa_v3) FAILED in vidIQ with limitReached; scheduled runs of 29-31 Dec made no video (31 Dec: usage limit).
