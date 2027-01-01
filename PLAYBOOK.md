@@ -213,3 +213,6 @@ doll_v1: the user published it himself (said so 2027-01-01). NEVER post it again
 donk (CS2, Team Spirit). User's own sound (phonk, not recognised), 16.1 s, beat 0.446 s, quiet 7.25-9.0, drop 9.05. Intro calm donk -> quiet with the trophy -> after the drop frag / reaction on every beat. Sources: YT 6htsyf1YPLI (1080p, best: faces + frags), s9Rfvy7Nt9w, AXwF_dnwlNM, hsd1ROTI1ik. kills.py finds frags by the red kill feed. Code: scripts/donk_edit.
 
 v2 = rebuilt after the user's reference: 9:16 with a centre square, calm long takes (1.3-3.1 s), no shakes, walk-out fire on the drop, one continuous 3-kill with face cam, fades from black. Walk-out and hands-behind-head shots come from the reference itself (576p, upscaled). v1 (flashy, a cut on every beat) is dropped. Code: scripts/donk_edit/dk2.py
+
+## Files for the user's phone (2027-01-01)
+The user's Redmi showed "cannot play this format" for donk_v2 (H.264 High level 4.2, 1080x1920 at 60 fps). Files sent in chat: 30 fps, Main profile, level 4.0, no B-frames, bt709 tags. The 60 fps master stays in videos/ for publishing.
