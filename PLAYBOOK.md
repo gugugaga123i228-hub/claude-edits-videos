@@ -17,7 +17,7 @@ Published: jack_v1 (Jack Sparrow), walter_v1 (Walter White, 2026-11-26 12:30, po
 
 ## Pre-made queue
 - 2027-01-03 (SUN) 15:00 Kyiv: donk_v4 (donk, CS2; postId 3d03fb37-80b0-4ae2-aa42-cdd058d008b6, allowDeferral on, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
-- 2027-01-02 (SAT) 15:00 Kyiv: kurkupa_v3 (Куркупа; new postId 362bb574-864e-4550-8a67-d4db69ed9620, allowDeferral on, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
+- 2027-01-02 (SAT) 15:00 Kyiv: kurkupa_v3 (Куркупа; scheduled through PICSART, postId 6b37b991ab4f96fad790f3a5; the vidIQ one 362bb574 is cancelled to a draft, never publish it; do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2027-01-01 (FRI) 15:00 Kyiv: vasya_v2 (Вася, Судная ночь; postId 033cb31d-b85e-46cc-a969-81cde10b22b7, allowDeferral on: may go out later if the vidIQ limit is reached, do NOT repost), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-28 (MON) 15:00 Kyiv: kurkupa_v3 (Куркупа, reference intro + «Он гениален»; postId 27975123-0baa-4b82-909d-bbf8a1fa5fb5), approved by the user, already SCHEDULED, do NOT make a new video for this slot
 - 2026-12-27 (SUN) 15:00 Kyiv: NOT PUBLISHED (failed at 15:00 and 18:29: limitReached, TikTok's daily limit for all creators publishing through vidIQ; Windsor lacks the publishing scope: reconnect at onboard.windsor.ai/app/tiktok_organic_v2). User may post it by hand; check the profile before any retry, never post twice. doll_v1 (My Dress-Up Darling; user's own sound; postId 0ab3c0d1-cd50-41c5-b219-45013712b499), approved by the user, already SCHEDULED, do NOT make a new video for this slot
@@ -225,3 +225,8 @@ v3: user said «Не очень»: wrong frags, the DONK card and the ending; wa
 
 ## vidIQ delivery problem (2027-01-01)
 vasya_v2 (allowDeferral on) was NOT published: vidIQ status completed + deliveredAsDraft = it landed in the user's TikTok inbox/drafts without a caption, and he has to finish it in the app. After every slot check vidiq_social_post_status: only a postUrl means it is public. Do not tell the user it will come out by itself. Never repost a deliveredAsDraft video.
+
+## Publishing route: Picsart (since 2027-01-01)
+User connected @claude.edits2 to Picsart (accountId 6b37b8ddc4a94fc3491584c5) and told Claude to do the posting itself. Route for a video he approved: picsart_drive_upload (raw GitHub URL) -> picsart_social_publish (scheduledFor, PUBLIC_TO_EVERYONE, comments on, videoMadeWithAi true) -> picsart_social_post_status(accountId, submittedAt, contentHash, postId). Never keep the same video scheduled in vidIQ too.
+- vasya_v2: sent 2027-01-01 16:34, postId 6b37b982b2d4ebc33be6ad48, submittedAt 2027-01-01T14:34:40.940Z, contentHash 5b970edfe56605daa704648b48b09386
+- kurkupa_v3: 2027-01-02 15:00, postId 6b37b991ab4f96fad790f3a5, submittedAt 2027-01-01T14:34:56.452Z, contentHash 16292b44acd4e9257c9966f2a477b440
